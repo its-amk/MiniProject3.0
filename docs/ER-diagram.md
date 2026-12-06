@@ -5,6 +5,8 @@ erDiagram
   USERS ||--o| LEARNER_PROFILES : has
   USERS ||--o| ARTISAN_PROFILES : has
   USERS ||--o| EMPLOYER_PROFILES : has
+  STATES ||--o{ REGIONS : "contains (Mysuru, Salem, Dhanbad)"
+  REGIONS ||--o{ DISTRICT_PRODUCTS : "ODOP products"
   REGIONS ||--o{ USERS : "home region"
   REGIONS ||--o{ TRADITIONAL_SKILLS : contains
   SKILL_CATEGORIES ||--o{ TRADITIONAL_SKILLS : groups
@@ -31,8 +33,6 @@ erDiagram
   USERS ||--o{ NOTIFICATIONS : receives
   USERS ||--o{ REVIEWS : writes
   USERS ||--o{ REPORTS : files
-  USERS ||--o{ ENQUIRIES : sends
-  ARTISAN_PROFILES ||--o{ ENQUIRIES : receives
   USERS ||--o{ ADMIN_VERIFICATIONS : "admin decides"
   USERS ||--o{ AUDIT_LOGS : generates
 ```
