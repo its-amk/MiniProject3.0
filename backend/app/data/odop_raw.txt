@@ -1,0 +1,1088 @@
+# One District One Product (ODOP) — DPIIT, Ministry of Commerce & Industry
+# Source: ODOP Product List v32 (19 Aug 2025), https://static.investindia.gov.in/s3fs-public/2025-08/20250819_v32_odop_product_list.pdf
+# Format: State | District | Product | Category
+Andaman & Nicobar Islands | Nicobars | Coconut & Coconut based products | Agriculture
+Andaman & Nicobar Islands | North and Middle Andaman | Fisheries/Marine products | Marine
+Andaman & Nicobar Islands | South Andamans | Marine Products | Marine
+Andhra Pradesh | Alluri Sitarama Raju | Coffee (Araku) | Agriculture
+Andhra Pradesh | Alluri Sitarama Raju | Bamboo Craft | Handicraft
+Andhra Pradesh | Alluri Sitarama Raju | Rock Bee Honey | Food Processing
+Andhra Pradesh | Anakapalli | Etikoppaka Lacquerware/ Wooden Toys | Handicraft
+Andhra Pradesh | Anakapalli | Palm Leaf | Agriculture
+Andhra Pradesh | Anakapalli | Payakaraopet Silk Sarees | Handloom
+Andhra Pradesh | Ananthpuram (Anantapur) | Cotton/Jean Pants | Textile
+Andhra Pradesh | Ananthpuram (Anantapur) | Dharmavaram Silk Sarees | Handloom
+Andhra Pradesh | Annamayya (Rayachoty) | Cotton / Jean Pants | Textile
+Andhra Pradesh | Annamayya (Rayachoty) | Red Sander & Wood Carvings | Handicraft
+Andhra Pradesh | Annamayya (Rayachoty) | Raja Rani Dolls | Handicraft
+Andhra Pradesh | Annamayya (Rayachoty) | Applique Work | Handloom
+Andhra Pradesh | Annamayya (Rayachoty) | Mandanapalle Silk Sarees | Handloom
+Andhra Pradesh | Bapatla | Granite Cutting and Polishing | Manufacturing
+Andhra Pradesh | Bapatla | Cotton Bags | Handicraft
+Andhra Pradesh | Bapatla | Chirala Silk Sarees | Handloom
+Andhra Pradesh | Chittoor | Venkatagiri Sarees | Handloom
+Andhra Pradesh | Chittoor | Mango Pulp | Food Processing
+Andhra Pradesh | Chittoor | The Glass Beads | Manufacturing
+Andhra Pradesh | Chittoor | Kollangantu Tie & Dye Check Lungies | Textile
+Andhra Pradesh | Chittoor | Teracotta | Handicraft
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Natural banana fibres | Manufacturing
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Bandaru Lanka Sarees | Handloom
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Angara Sarees | Handloom
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Coconut & Coir | Handicraft
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Shrimp | Marine
+Andhra Pradesh | Dr BR Ambedkar Konaseema | Pasalapudi Sarees | Handloom
+Andhra Pradesh | East Godavari | Fruit Based Food Products (Pickles, Mango Jelly, Fruit Pulp) | Food Processing
+Andhra Pradesh | East Godavari | Ratnam pens | Manufacturing
+Andhra Pradesh | East Godavari | White Wood Birds | Handicraft
+Andhra Pradesh | East Godavari | Veeravaram Silk Sarees | Handloom
+Andhra Pradesh | East Godavari | Dulla Sarees | Handloom
+Andhra Pradesh | Eluru | Gold Jewellery | Handicraft
+Andhra Pradesh | Eluru | Hand Knotted Carpet weaving | Handicraft
+Andhra Pradesh | Eluru | Walking Sticks | Handicraft
+Andhra Pradesh | Eluru | Nuziveedu veena | Handicraft
+Andhra Pradesh | Eluru | Eluru Cotton Sarees | Handloom
+Andhra Pradesh | Guntur | Chillies | Agriculture
+Andhra Pradesh | Guntur | Bronze Casting | Manufacturing
+Andhra Pradesh | Guntur | Mangalagiri Sarees and Fabric | Handloom
+Andhra Pradesh | Kakinada | Uppada Jamdani Sarees | Handloom
+Andhra Pradesh | Kakinada | Peddapuram Silk Dhotis, Upper and shirtings | Textile
+Andhra Pradesh | Kakinada | Kalamkari Block Printing | Handloom
+Andhra Pradesh | Kakinada | Cashew Kernel | Agriculture
+Andhra Pradesh | Krishna | Machilipatnam Kalamkari | Handloom
+Andhra Pradesh | Krishna | Pedana kalamkari Fabrics | Textile
+Andhra Pradesh | Krishna | Bandar / Polavaram Sarees | Handloom
+Andhra Pradesh | Krishna | Gold Jewellery | Handicraft
+Andhra Pradesh | Kurnool | Stone carved products | Handicraft
+Andhra Pradesh | Kurnool | Kodumuru Gadwal Sarees | Handloom
+Andhra Pradesh | Kurnool | Yemmiganuru Bedsheets | Textile
+Andhra Pradesh | Nandyal | Allagadda Stone Carving | Handicraft
+Andhra Pradesh | Nandyal | Banganapalli Mangoes | Food Processing
+Andhra Pradesh | Nandyal | Nandivargam plain towels & plain lungis | Textile
+Andhra Pradesh | NTR | Kondapalli Toys | Handicraft
+Andhra Pradesh | NTR | Bandar type Resham (Art Silk) Sarees | Handloom
+Andhra Pradesh | Palnadu | Durgi Stone Carving | Handicraft
+Andhra Pradesh | Palnadu | Sattenapalli Bedsheets | Textile
+Andhra Pradesh | Palnadu | Leather Puppets | Handicraft
+Andhra Pradesh | Palnadu | Spice Products | Agriculture
+Andhra Pradesh | Parvathipuram Manyam | Bobbili Veena | Handicraft
+Andhra Pradesh | Parvathipuram Manyam | Bobbili Sarees | Handloom
+Andhra Pradesh | Parvathipuram Manyam | Savara Adivasi Paintings | Handicraft
+Andhra Pradesh | Parvathipuram Manyam | Rice | Agriculture
+Andhra Pradesh | Prakasam | Granite (Black Galaxy) | Manufacturing
+Andhra Pradesh | Prakasam | Ethamukkala Check Lungis | Textile
+Andhra Pradesh | Sri Potti Sriramulu Nellore | Udayagiri Wooden Cutlery | Handicraft
+Andhra Pradesh | Sri Potti Sriramulu Nellore | Patturu Cotton Silk Sarees | Handloom
+Andhra Pradesh | Sri Sathya Sai | Silk Sarees | Handloom
+Andhra Pradesh | Sri Sathya Sai | Leather Puppets | Handicraft
+Andhra Pradesh | Sri Sathya Sai | Dharmavaram Silk Sarees | Handloom
+Andhra Pradesh | Srikakulam | Ponduru Cotton Sarees | Textile
+Andhra Pradesh | Srikakulam | Budithi Brassware | Handicraft
+Andhra Pradesh | Srikakulam | Jute Works | Handicraft
+Andhra Pradesh | Srikakulam | Cashew Kernels | Agriculture
+Andhra Pradesh | Tirupati | Srikalahasti Kalamkari Fabrics/ Handicrafts | Handloom
+Andhra Pradesh | Tirupati | Venkatagiri Cotton Sarees | Handloom
+Andhra Pradesh | Tirupati | Wood Carvings | Handicraft
+Andhra Pradesh | Tirupati | Chennuru Silk Sarees | Handloom
+Andhra Pradesh | Visakhapatnam | Seafood Cluster | Marine
+Andhra Pradesh | Visakhapatnam | Basket Weaving | Handicraft
+Andhra Pradesh | Vizianagaram | Mango Jelly | Food Processing
+Andhra Pradesh | Vizianagaram | Bobbili Veena | Handicraft
+Andhra Pradesh | Vizianagaram | Design Bedsheets | Textile
+Andhra Pradesh | West Godavari | Processed Prawn & Shrimp | Marine
+Andhra Pradesh | West Godavari | Veeravaram Light Weight Sarees | Handloom
+Andhra Pradesh | West Godavari | Narsapur Crochet Laces | Handloom
+Andhra Pradesh | Y.S.R. Kadapa | Vonipenta Brass | Handicraft
+Andhra Pradesh | Y.S.R. Kadapa | Madhavaram Sarees | Handloom
+Andhra Pradesh | Y.S.R. Kadapa | Proddatur Raw (Kora) Silk Shirting | Textile
+Arunachal Pradesh | Anjaw | Large Cardamom | Agriculture
+Arunachal Pradesh | Bichom | Large Cardamom | Agriculture
+Arunachal Pradesh | Changlang | Traditional Handloom and Handicraft Products | Handicraft
+Arunachal Pradesh | Dibang Valley | Kiwi | Agriculture
+Arunachal Pradesh | East Kameng | Orange | Agriculture
+Arunachal Pradesh | East Siang | Textile and Traditional Handloom Products | Textile
+Arunachal Pradesh | Kamle | Organic Green Tea | Agriculture
+Arunachal Pradesh | Keyi Panyor | Sweet Chestnut | Agriculture
+Arunachal Pradesh | Kra Daadi | Large Cardamom | Agriculture
+Arunachal Pradesh | Kurung Kumey | Large Cardamom | Agriculture
+Arunachal Pradesh | Leparada | Finger Millet | Agriculture
+Arunachal Pradesh | Lohit | Mustard Seed | Agriculture
+Arunachal Pradesh | Longding | Foxtail Millet | Agriculture
+Arunachal Pradesh | Lower Dibang Valley | Traditional Textiles and Handloom Products | Textile
+Arunachal Pradesh | Lower Siang | Areca Nut | Agriculture
+Arunachal Pradesh | Lower Subansiri | Kiwi | Agriculture
+Arunachal Pradesh | Namsai | Khampti Rice (Khau Tai) | Agriculture
+Arunachal Pradesh | Pakke Kessang | Jua and Lahi Rice | Agriculture
+Arunachal Pradesh | Papum Pare | Turmeric | Agriculture
+Arunachal Pradesh | Shi Yomi | Kiwi | Agriculture
+Arunachal Pradesh | Siang | Ginger | Agriculture
+Arunachal Pradesh | Tawang | Monpa Hand Bags | Handicraft
+Arunachal Pradesh | Tirap | Pickle | Food Processing
+Arunachal Pradesh | Upper Siang | Cane & Bamboo Products | Handicraft
+Arunachal Pradesh | Upper Subansiri | Finger Millet | Agriculture
+Arunachal Pradesh | West Kameng | Kidney Beans | Agriculture
+Arunachal Pradesh | West Siang | Pineapple | Agriculture
+Assam | Bajali | Rice | Agriculture
+Assam | Baksa | Honey | Agriculture
+Assam | Barpeta | Bell Metal Products | Handicraft
+Assam | Barpeta | Rice | Agriculture
+Assam | Biswanath | Tea | Agriculture
+Assam | Bongaigaon | Maize | Agriculture
+Assam | Cachar | Scented and Glutinous Rice | Agriculture
+Assam | Charaideo | Aromatic Rice | Agriculture
+Assam | Chirang | Lemon | Agriculture
+Assam | Darrang | Vegetables | Agriculture
+Assam | Dhemaji | Red Rice | Agriculture
+Assam | Dhubri | Chilly | Agriculture
+Assam | Dibrugarh | Organic Tea | Agriculture
+Assam | Dima Hasao | Ginger | Agriculture
+Assam | Goalpara | Banana | Agriculture
+Assam | Golaghat | Agarwood & Its Derivatives | Manufacturing
+Assam | Golaghat | Orthodox tea | Agriculture
+Assam | Hailakandi | Arecanut | Agriculture
+Assam | Hojai | Jaggery | Food Processing
+Assam | Jorhat | Bhoot Jholokia | Agriculture
+Assam | Kamrup Metro | Home Furnishing made of Eri, Muga & Assam Silk | Handicraft
+Assam | Kamrup | Banana | Agriculture
+Assam | Karbi Anglong | Ginger | Agriculture
+Assam | Karimganj | Plates and Bowls made of Arecanut Leaf Sheath | Manufacturing
+Assam | Karimganj | Cane & Bamboo Furniture & Decorative Items | Handicraft
+Assam | Kokrajhar | Mushroom | Agriculture
+Assam | Lakhimpur | Handloom Products of Silk & Cotton | Handloom
+Assam | Lakhimpur | Processed Pork | Food Processing
+Assam | Majuli | Mustard Seeds | Agriculture
+Assam | Morigaon | Maize | Agriculture
+Assam | Nagaon | Pearl | Handicraft
+Assam | Nagaon | Fruits and vegetables | Agriculture
+Assam | Nalbari | Rice & Rice Products | Agriculture
+Assam | Sivasagar | Rice & Rice Products | Agriculture
+Assam | Sonitpur | Parboiled Rice, Steam Rice & all Rice products | Agriculture
+Assam | South Salmara Mankachar | Processed cashew nuts | Food Processing
+Assam | Tamulpur | Honey | Agriculture
+Assam | Tinsukia | Assam Lemon | Agriculture
+Assam | Udalguri | Orthodox Tea (black) and Green Tea | Agriculture
+Assam | Udalguri | Eri (cocoon and fabric) | Textile
+Assam | West Karbi Anglong | Ginger | Agriculture
+Bihar | Araria | Makhana | Agriculture
+Bihar | Araria | Jute | Handicraft
+Bihar | Arwal | Mushroom | Agriculture
+Bihar | Aurangabad | Lemon Grass | Agriculture
+Bihar | Aurangabad | Strawberry | Agriculture
+Bihar | Banka | Banka Silk | Handloom
+Bihar | Banka | Katarni Rice | Agriculture
+Bihar | Begusarai | Maize | Agriculture
+Bihar | Begusarai | Chilly | Agriculture
+Bihar | Bhagalpur | Bhagalpur Silk | Handloom
+Bihar | Bhagalpur | Manjusha Painting | Handicraft
+Bihar | Bhagalpur | Jardalu Mango | Agriculture
+Bihar | Bhojpur | Bhojpur Painting | Handicraft
+Bihar | Bhojpur | Applique Work | Handloom
+Bihar | Buxar | Sonachur Rice | Agriculture
+Bihar | Buxar | Hand Embroidery | Handloom
+Bihar | Darbhanga | Makhana (Foxnut) | Agriculture
+Bihar | Darbhanga | Madhubani Paintings | Handicraft
+Bihar | Darbhanga | Terracotta | Handicraft
+Bihar | East Champaran | Seep Buttons | Manufacturing
+Bihar | East Champaran | Litchi | Agriculture
+Bihar | Gaya | Stone Art | Handicraft
+Bihar | Gaya | Tilkut | Food Processing
+Bihar | Gaya | Handloom/Garments | Textile
+Bihar | Gopalganj | Sugarcane | Agriculture
+Bihar | Gopalganj | Turmeric | Agriculture
+Bihar | Jamui | Crochet Goods | Handicraft
+Bihar | Jamui | Jackfruit | Agriculture
+Bihar | Jehanabad | Mushroom | Agriculture
+Bihar | Kaimur | Rice | Agriculture
+Bihar | Kaimur | Carpet | Textile
+Bihar | Katihar | Jute | Handicraft
+Bihar | Katihar | Makhana (Foxnut) | Agriculture
+Bihar | Khagaria | Banana | Agriculture
+Bihar | Khagaria | Bamboo Art | Handicraft
+Bihar | Kishanganj | Tea | Agriculture
+Bihar | Kishanganj | Pineapple | Agriculture
+Bihar | Lakhisarai | Tomato | Agriculture
+Bihar | Lakhisarai | Pulses (Masoor) | Food Processing
+Bihar | Madhepura | Bamboo Art | Handicraft
+Bihar | Madhepura | Mango | Agriculture
+Bihar | Madhubani | Madhubani Painting | Handicraft
+Bihar | Madhubani | Sikki Painting | Handicraft
+Bihar | Madhubani | Makhana (Foxnut) | Agriculture
+Bihar | Munger | Lemon Grass | Agriculture
+Bihar | Munger | Mentha | Agriculture
+Bihar | Muzaffarpur | Shahi Litchi | Agriculture
+Bihar | Muzaffarpur | Sujni Embroidery | Handloom
+Bihar | Muzaffarpur | Bags & Garments | Textile
+Bihar | Nalanda | Bawan Booti | Handloom
+Bihar | Nalanda | Silao Khaja | Food Processing
+Bihar | Nawada | Magahi Paan/ Betel Vine | Food Processing
+Bihar | Nawada | Handloom | Handloom
+Bihar | Patna | Brass Metal Work | Handicraft
+Bihar | Patna | Tikuli Paintings | Handicraft
+Bihar | Patna | Garments & Active Wear | Textile
+Bihar | Purnia | Bamboo Art | Handicraft
+Bihar | Purnia | Jute | Handicraft
+Bihar | Purnia | Makhana (Foxnut) | Agriculture
+Bihar | Rohtas | Sonachur Rice | Agriculture
+Bihar | Rohtas | Tomato | Agriculture
+Bihar | Saharsa | Makhana (Foxnut) | Agriculture
+Bihar | Samastipur | Bamboo Art | Handicraft
+Bihar | Samastipur | Turmeric | Agriculture
+Bihar | Saran | Tomato | Agriculture
+Bihar | Sheikhpura | Onion | Agriculture
+Bihar | Sheohar | Maize | Agriculture
+Bihar | Sitamarhi | Sikki Art | Handicraft
+Bihar | Sitamarhi | Applique Work | Handloom
+Bihar | Sitamarhi | Litchi | Agriculture
+Bihar | Siwan | Mentha | Agriculture
+Bihar | Supaul | Lac Bangles | Handicraft
+Bihar | Supaul | Makhana (Foxnut) | Agriculture
+Bihar | Vaishali | Sujni Embroidery | Handloom
+Bihar | Vaishali | Banana | Agriculture
+Bihar | Vaishali | Honey | Agriculture
+Bihar | West Champaran | Marcha Chura | Food Processing
+Bihar | West Champaran | Ready made Garments | Textile
+Chandigarh | Chandigarh | Tourism | Tourism
+Chhattisgarh | Balod | Handloom | Handloom
+Chhattisgarh | Baloda Bazar | Rice based products - poha etc | Food Processing
+Chhattisgarh | Balrampur | Rice - Jiraphul, Bisni etc | Agriculture
+Chhattisgarh | Bastar | Bell Metal (Dhokra) | Handicraft
+Chhattisgarh | Bastar | Tamarind | Agriculture
+Chhattisgarh | Bemetara | Papaya Based Product | Food Processing
+Chhattisgarh | Bijapur | Minor Forest Produce - Tamarind and Mahua | Agriculture
+Chhattisgarh | Bilaspur | Black Rice | Agriculture
+Chhattisgarh | Dantewada | Minor Forest Produce - Tamarind | Agriculture
+Chhattisgarh | Dhamtari | Rice | Agriculture
+Chhattisgarh | Durg | Tomato Based Product | Food Processing
+Chhattisgarh | Gariaband | Minor Forest Produce - Chironji | Agriculture
+Chhattisgarh | Gaurella Pendra Marwahi | Groundnuts | Agriculture
+Chhattisgarh | Janjgir-Champa | Kosa | Handloom
+Chhattisgarh | Jashpur | Litchi | Agriculture
+Chhattisgarh | Kabirdham | Sugarcane based product (Jaggery, Molasses) | Food Processing
+Chhattisgarh | Kanker | Custard Apple Based Product | Food Processing
+Chhattisgarh | Khairagarh-Chhuikhadan-Gandai | Soyabean | Agriculture
+Chhattisgarh | Kondagaon | Bell Metal (Dhokra) | Handicraft
+Chhattisgarh | Kondagaon | Bastar Craft | Handicraft
+Chhattisgarh | Korba | Minor Forest Produce - Mahua | Food Processing
+Chhattisgarh | Koriya | Tomato | Agriculture
+Chhattisgarh | Mahasamund | Milk Based Product | Dairy
+Chhattisgarh | Manendragarh-Chirmiri-Bharatpur | Tomato | Agriculture
+Chhattisgarh | Mohla-Manpur-Ambagarh Chowki | Soyabean | Agriculture
+Chhattisgarh | Mungeli | Groundnuts | Agriculture
+Chhattisgarh | Narayanpur | Black Gram | Agriculture
+Chhattisgarh | Raigarh | Tomato | Agriculture
+Chhattisgarh | Raipur | Papaya Based Product | Food Processing
+Chhattisgarh | Rajnandgaon | Soyabean | Agriculture
+Chhattisgarh | Sakti | Kosa | Handloom
+Chhattisgarh | Sarangarh-Bilaigarh | Tomato | Agriculture
+Chhattisgarh | Sukma | Wooden Craft | Handicraft
+Chhattisgarh | Sukma | Millet Based Product | Food Processing
+Chhattisgarh | Surajpur | Turmeric | Agriculture
+Chhattisgarh | Surguja | Jackfruit | Agriculture
+Dadra and Nagar Haveli and Daman and Diu | Dadra and Nagar Haveli | Textile (Yarn) | Textile
+Dadra and Nagar Haveli and Daman and Diu | Daman | Plastic Products | Manufacturing
+Dadra and Nagar Haveli and Daman and Diu | Diu | Marine | Marine
+Delhi | Central | Dry Fruits & Spices | Agriculture
+Delhi | East | Ceramic Tiles & Sanitary Goods | Manufacturing
+Delhi | New Delhi | Automobile Refurbishing Component | Manufacturing
+Delhi | North | Light engineering goods | Manufacturing
+Delhi | North East | Apparels (Jackets & Jeans) | Textile
+Delhi | North West | Stainless Steel Utensils/ Kitchen Ware | Manufacturing
+Delhi | Shahdara | Readymade Clothes/Garments | Textile
+Delhi | South | Tourism (Medical & Religious) | Tourism
+Delhi | South East | Embroidery/ Sequence Ladies Garments | Textile
+Delhi | South West | Milk Based Product | Dairy
+Delhi | West | Furniture items | Manufacturing
+Goa | North Goa | Cashew Nuts | Agriculture
+Goa | North Goa | Feni | Food Processing
+Goa | South Goa | Feni | Food Processing
+Goa | South Goa | Cashew Nuts | Agriculture
+Himachal Pradesh | Bilaspur | Processing of Indian Gooseberry (Amla) | Food Processing
+Himachal Pradesh | Chamba | Chamba Rumal | Handloom
+Himachal Pradesh | Hamirpur | Agro-products processing | Food Processing
+Himachal Pradesh | Kangra | Kangra Tea | Agriculture
+Himachal Pradesh | Kangra | Kangra Paintings | Handicraft
+Himachal Pradesh | Kinnaur | Oil - Himachali Chulli | Manufacturing
+Himachal Pradesh | Kullu | Shawl - Kullu | Handloom
+Himachal Pradesh | Lahaul and Spiti | Processing of Seabuckthorn (Charma) | Food Processing
+Himachal Pradesh | Mandi | Steel Furniture | Manufacturing
+Himachal Pradesh | Shimla | Tourism | Tourism
+Himachal Pradesh | Sirmaur | Packaging (Corrugated Boxes) | Manufacturing
+Himachal Pradesh | Solan | Mushrooms | Agriculture
+Himachal Pradesh | Una | Light Engineering Industry | Manufacturing
+Jammu and Kashmir | Anantnag | Trout Fish | Marine
+Jammu and Kashmir | Bandipora | Crewel Based Shawl | Textile
+Jammu and Kashmir | Baramulla | Apples | Agriculture
+Jammu and Kashmir | Budgam | Kani Shawls | Handloom
+Jammu and Kashmir | Doda | Natural Oils (Lavender) | Manufacturing
+Jammu and Kashmir | Ganderbal | Wicker Willow | Handicraft
+Jammu and Kashmir | Jammu | Basmati Rice | Agriculture
+Jammu and Kashmir | Kathua | Basohli Pashmina | Handloom
+Jammu and Kashmir | Kathua | Basohli Painting | Handicraft
+Jammu and Kashmir | Kishtwar | Saffron | Agriculture
+Jammu and Kashmir | Kulgam | Garlic | Agriculture
+Jammu and Kashmir | Kupwara | Walnut | Agriculture
+Jammu and Kashmir | Poonch | Pecan nut | Agriculture
+Jammu and Kashmir | Pulwama | Saffron | Agriculture
+Jammu and Kashmir | Rajouri | Walnut | Agriculture
+Jammu and Kashmir | Ramban | Honey | Agriculture
+Jammu and Kashmir | Reasi | Aromatic Plants | Agriculture
+Jammu and Kashmir | Samba | Mushroom | Agriculture
+Jammu and Kashmir | Shopian | Apple | Agriculture
+Jammu and Kashmir | Srinagar | Silk Carpet (Hand Knotted Carpet) | Handicraft
+Jammu and Kashmir | Udhampur | Garlic | Agriculture
+Jharkhand | Bokaro | Woodcraft | Handicraft
+Jharkhand | Chatra | Vegetable | Agriculture
+Jharkhand | Deoghar | Lac Products | Manufacturing
+Jharkhand | Dhanbad | Coal | Manufacturing
+Jharkhand | Dumka | Bamboo | Handicraft
+Jharkhand | East Singhbhum | Paitkar Painting | Handicraft
+Jharkhand | Garhwa | Carpets | Textile
+Jharkhand | Giridih | Steel-TMT Bar | Manufacturing
+Jharkhand | Godda | Tasar Silk | Handloom
+Jharkhand | Gumla | Ragi | Agriculture
+Jharkhand | Hazaribagh | Sohrai Painting | Handicraft
+Jharkhand | Jamtara | Cashew Nuts | Agriculture
+Jharkhand | Khunti | Lac | Handicraft
+Jharkhand | Koderma | Mica | Manufacturing
+Jharkhand | Latehar | Mahua | Agriculture
+Jharkhand | Lohardaga | Honey | Agriculture
+Jharkhand | Pakur | Jute | Handicraft
+Jharkhand | Palamu | Pulses - Arhar | Agriculture
+Jharkhand | Ramgarh | Silver Jewellery | Manufacturing
+Jharkhand | Ranchi | Ready Made Garments | Textile
+Jharkhand | Sahibganj | Jute | Handicraft
+Jharkhand | Seraikela Kharsawan | Kharsawan Silk | Textile
+Jharkhand | Simdega | Minor Forest Produce | Agriculture
+Jharkhand | West Singhbhum | Custard Apple | Agriculture
+Karnataka | Bagalkote | Ilkal Saree | Handloom
+Karnataka | Ballari | Steel and Allied activities | Manufacturing
+Karnataka | Ballari | Bellary Denim Jeans | Textile
+Karnataka | Belagavi | Auto components | Manufacturing
+Karnataka | Belagavi | Foundry | Manufacturing
+Karnataka | Bengaluru Rural | Aerospace & Defence | Manufacturing
+Karnataka | Bengaluru Rural | Ready-made garment Manufacturing | Textile
+Karnataka | Bengaluru Urban | IT/ITES and R&D | Others
+Karnataka | Bengaluru Urban | Handloom Silk Sarees | Handloom
+Karnataka | Bidar | Bidriware | Handicraft
+Karnataka | Chamarajanagar | Turmeric | Agriculture
+Karnataka | Chamarajanagar | Stone Work | Handicraft
+Karnataka | Chikkaballapura | ESDM (Electronics) | Manufacturing
+Karnataka | Chikkaballapura | Shidlaghatta silk and Raw Silk based sarees | Handloom
+Karnataka | Chikkamagaluru | Coffee - Arabica | Agriculture
+Karnataka | Chikkamagaluru | Spices | Agriculture
+Karnataka | Chikkamagaluru | Areca leaf based Products (Plates, Cups) | Handicraft
+Karnataka | Chitradurga | Molakalmuru sarees | Handloom
+Karnataka | Dakshina Kannada | Marine Products | Marine
+Karnataka | Dakshina Kannada | Textile processing | Textile
+Karnataka | Davanagere | Millets | Agriculture
+Karnataka | Davanagere | Cotton based processing (ginning) & garmenting | Textile
+Karnataka | Dharwad | FMCG | Manufacturing
+Karnataka | Dharwad | Valve Manufacturing | Manufacturing
+Karnataka | Gadag | Byadgi Chillies | Agriculture
+Karnataka | Gadag | Textiles | Textile
+Karnataka | Hassan | Coir products | Handicraft
+Karnataka | Hassan | Jacquard Bedsheet | Textile
+Karnataka | Haveri | Byadgi Chilli | Agriculture
+Karnataka | Haveri | Spice Products | Agriculture
+Karnataka | Kalaburagi | Toor Dal | Agriculture
+Karnataka | Kalaburagi | Cement | Manufacturing
+Karnataka | Kalaburagi | Shahabad stones | Manufacturing
+Karnataka | Kodagu | Coffee | Agriculture
+Karnataka | Kodagu | Spices | Agriculture
+Karnataka | Kodagu | Homemade chocolates/wines | Food Processing
+Karnataka | Kolar | Automobiles | Manufacturing
+Karnataka | Kolar | Shivarapatna stone craft | Handicraft
+Karnataka | Koppal | Kinhal toys | Handicraft
+Karnataka | Mandya | Jaggery | Food Processing
+Karnataka | Mandya | Rice based products | Food Processing
+Karnataka | Mysuru | ESDM (Electronics) | Manufacturing
+Karnataka | Mysuru | Rosewood inlay art | Handicraft
+Karnataka | Raichur | Pharma | Manufacturing
+Karnataka | Raichur | Cotton and cotton based products | Textile
+Karnataka | Bengaluru South | Channapatna toys | Handicraft
+Karnataka | Bengaluru South | EV Cluster | Manufacturing
+Karnataka | Shivamogga | BioPharma and Wellness | Manufacturing
+Karnataka | Shivamogga | Wooden Carving | Handicraft
+Karnataka | Tumakuru | Machine Tools | Manufacturing
+Karnataka | Tumakuru | Coir based Industries | Handicraft
+Karnataka | Udupi | Marine Products | Marine
+Karnataka | Udupi | Gems and Jewellery | Manufacturing
+Karnataka | Uttara Kannada | Spices | Agriculture
+Karnataka | Uttara Kannada | Ayurvedic Medicine Manufacturing | Manufacturing
+Karnataka | Vijayanagara | Sandur Lambani Embroidery | Handicraft
+Karnataka | Vijayapura | Raisins | Agriculture
+Karnataka | Vijayapura | Agricultural Implements | Manufacturing
+Karnataka | Yadgir | Pharmaceuticals | Manufacturing
+Karnataka | Yadgir | Cotton and Cotton based Products | Textile
+Kerala | Alappuzha | Coir products | Handicraft
+Kerala | Ernakulam | Oleoresins | Agriculture
+Kerala | Idukki | Spices | Agriculture
+Kerala | Kannur | Handloom Products | Handloom
+Kerala | Kasaragod | Cashew Products | Food Processing
+Kerala | Kollam | Cashew Nut Products | Food Processing
+Kerala | Kottayam | Rubber Products | Manufacturing
+Kerala | Kozhikode | Coconut Products | Food Processing
+Kerala | Malappuram | Food Products | Food Processing
+Kerala | Palakkad | Palakkadan Matta Rice | Agriculture
+Kerala | Pathanamthitta | Food Products | Food Processing
+Kerala | Thiruvananthapuram | Handloom Products | Textile
+Kerala | Thrissur | Coconut Products | Food Processing
+Kerala | Wayanad | Coffee | Agriculture
+Ladakh | Kargil | Apricot | Agriculture
+Ladakh | Kargil | Tourism | Tourism
+Ladakh | Leh Ladakh | Seabuckthorn | Agriculture
+Ladakh | Leh Ladakh | Pashmina | Handloom
+Lakshadweep | Lakshadweep District | Coconut Derived Products | Food Processing
+Manipur | Bishnupur | Moirang Phi Chanbi Phanek | Handloom
+Manipur | Chandel | Turmeric | Agriculture
+Manipur | Churachandpur | Handicraft - Tribals | Handicraft
+Manipur | Imphal East | Wangkhei Phee | Handloom
+Manipur | Imphal West | Toys - Laiphadibi | Handicraft
+Manipur | Imphal West | Khurkhul Muga | Handloom
+Manipur | Jiribam | Bamboo | Handicraft
+Manipur | Kakching | Rice - Black Chak-hao | Agriculture
+Manipur | Kamjong | King Chilli | Agriculture
+Manipur | Kangpokpi | Turmeric | Agriculture
+Manipur | Noney | Banana | Agriculture
+Manipur | Pherzawl | Ginger | Agriculture
+Manipur | Senapati | Kiwi | Agriculture
+Manipur | Tamenglong | Oranges (Tamenglong Mandarin) | Agriculture
+Manipur | Tengnoupal | Bamboo | Handicraft
+Manipur | Thoubal | Pineapple | Agriculture
+Manipur | Ukhrul | Kachai Lemon | Agriculture
+Meghalaya | East Garo Hills | Pineapple | Agriculture
+Meghalaya | East Jaintia Hills | Turmeric | Agriculture
+Meghalaya | East Khasi Hills | Khasi Mandarin (Orange) | Agriculture
+Meghalaya | East Khasi Hills | Cane & Bamboo Handicrafts | Handicraft
+Meghalaya | Eastern West Khasi Hills | Kiwi | Agriculture
+Meghalaya | Eastern West Khasi Hills | Cane & Bamboo Products | Handicraft
+Meghalaya | North Garo Hills | Banana | Agriculture
+Meghalaya | Ri Bhoi | Pineapple | Agriculture
+Meghalaya | Ri Bhoi | Eri Silk Handloom (Ryndia) | Handloom
+Meghalaya | South Garo Hills | Jackfruit | Agriculture
+Meghalaya | South West Garo Hills | Pineapple | Agriculture
+Meghalaya | South West Khasi Hills | Honey | Agriculture
+Meghalaya | West Garo Hills | Cashew | Agriculture
+Meghalaya | West Jaintia Hills | Turmeric (Lakadong) | Agriculture
+Meghalaya | West Jaintia Hills | Black Pottery (Khiew Ranei) | Handicraft
+Meghalaya | West Khasi Hills | Ginger | Agriculture
+Meghalaya | West Khasi Hills | Cane & Bamboo Handicrafts (Mats) | Handicraft
+Mizoram | Aizawl | Dragon Fruit | Agriculture
+Mizoram | Champhai | Mizo Chilli | Agriculture
+Mizoram | Champhai | Passion Fruit | Agriculture
+Mizoram | Hnahthial | Mizo Chilli | Agriculture
+Mizoram | Khawzawl | Pineapple | Agriculture
+Mizoram | Khawzawl | Passion Fruit | Agriculture
+Mizoram | Kolasib | Dragon Fruit | Agriculture
+Mizoram | Lawngtlai | Mizo Chilli | Agriculture
+Mizoram | Lunglei | Banana | Agriculture
+Mizoram | Lunglei | Passion Fruit | Agriculture
+Mizoram | Mamit | Turmeric | Agriculture
+Mizoram | Saitual | Ginger | Agriculture
+Mizoram | Saitual | Passion Fruit | Agriculture
+Mizoram | Serchhip | Banana | Agriculture
+Mizoram | Serchhip | Passion Fruit | Agriculture
+Mizoram | Siaha | Mizo Chilli | Agriculture
+Nagaland | Chumoukedima | Pineapple | Agriculture
+Nagaland | Dimapur | Pineapple | Agriculture
+Nagaland | Dimapur | Bamboo | Handicraft
+Nagaland | Kiphire | Kholar (Kidney Beans) | Agriculture
+Nagaland | Kohima | Pickle | Food Processing
+Nagaland | Kohima | Naga Chilli | Agriculture
+Nagaland | Longleng | Ginger | Agriculture
+Nagaland | Mokokchung | Coffee | Agriculture
+Nagaland | Mokokchung | Tea | Agriculture
+Nagaland | Mon | Large Cardamom | Agriculture
+Nagaland | Mon | Bamboo | Handicraft
+Nagaland | Mon | Handicraft | Handicraft
+Nagaland | Niuland | Banana | Agriculture
+Nagaland | Niuland | Yam | Agriculture
+Nagaland | Noklak | Millet | Agriculture
+Nagaland | Noklak | Handicraft | Handicraft
+Nagaland | Peren | Naga King Chilli | Agriculture
+Nagaland | Peren | Handicraft | Handicraft
+Nagaland | Phek | Kiwi | Agriculture
+Nagaland | Phek | Wood/ Bamboo | Handicraft
+Nagaland | Shamator | Kholar (Kidney Beans) | Agriculture
+Nagaland | Tseminyu | Turmeric | Agriculture
+Nagaland | Tuensang | Kholar (Kidney Beans) | Agriculture
+Nagaland | Tuensang | Anthurium | Agriculture
+Nagaland | Wokha | Banana and Banana Products | Food Processing
+Nagaland | Zunheboto | Soyabean | Agriculture
+Odisha | Angul | Terracotta | Handicraft
+Odisha | Balasore | Marine Products | Marine
+Odisha | Balasore | Stone Craft | Handicraft
+Odisha | Bargarh | Handloom | Handloom
+Odisha | Bhadrak | Rice | Agriculture
+Odisha | Bhadrak | Fish | Marine
+Odisha | Bolangir | Cotton | Agriculture
+Odisha | Boudh | Handloom Patta Saree | Handloom
+Odisha | Cuttack | Silver Filigree (Tarakasi Art) | Handicraft
+Odisha | Cuttack | Handloom of Maniabandha | Handloom
+Odisha | Deogarh | Watermelon | Agriculture
+Odisha | Deogarh | Litchi | Agriculture
+Odisha | Dhenkanal | Handicrafts | Handicraft
+Odisha | Dhenkanal | Cashew | Agriculture
+Odisha | Gajapati | Cashew Kernel | Agriculture
+Odisha | Gajapati | Granite Slab | Manufacturing
+Odisha | Ganjam | Handloom | Handloom
+Odisha | Ganjam | Cashew | Agriculture
+Odisha | Jagatsinghpur | Rice | Agriculture
+Odisha | Jagatsinghpur | Marine | Marine
+Odisha | Jajpur | Stone Carving | Handicraft
+Odisha | Jharsuguda | Aluminium Ingot | Manufacturing
+Odisha | Jharsuguda | Chilly | Agriculture
+Odisha | Kalahandi | Handicraft (Wood Carving) | Handicraft
+Odisha | Kandhamal | Turmeric | Agriculture
+Odisha | Kendrapara | Golden Grass Product | Handicraft
+Odisha | Keonjhar | Terracotta | Handicraft
+Odisha | Khordha | Fish product | Marine
+Odisha | Khordha | Handicrafts (Stone Carving) | Handicraft
+Odisha | Khordha | Handicrafts (Pattachitra) | Handicraft
+Odisha | Khordha | Handicrafts (Palm Leaf Engraving) | Handicraft
+Odisha | Koraput | Cashew | Agriculture
+Odisha | Malkangiri | Millets | Agriculture
+Odisha | Malkangiri | Tribal Jewellery | Handicraft
+Odisha | Mayurbhanj | Rice | Agriculture
+Odisha | Nabarangpur | Maize | Agriculture
+Odisha | Nayagarh | Brass and Bell Metal | Handicraft
+Odisha | Nuapada | Cotton | Agriculture
+Odisha | Puri | Handicrafts (Pattachitra) | Handicraft
+Odisha | Puri | Marine Products | Marine
+Odisha | Rayagada | Cotton | Agriculture
+Odisha | Rayagada | Tamarind | Agriculture
+Odisha | Sambalpur | Sambalpuri Bandha Saree | Handloom
+Odisha | Sambalpur | Sambalpuri Fabric Jewellery | Handicraft
+Odisha | Subarnapur | Bomkai Sarees & Fabrics | Textile
+Odisha | Sundargarh | Bamboo Craft | Handicraft
+Puducherry | Karaikal | Chemicals and Allied Products | Others
+Puducherry | Mahe | Coir Products | Handicraft
+Puducherry | Puducherry | Pharmaceutical and Allied Products | Others
+Puducherry | Yanam | Fisheries and Allied Products | Marine
+Punjab | Amritsar | Embroidery | Handloom
+Punjab | Amritsar | Tourism | Tourism
+Punjab | Amritsar | Achar-Muraba (pickles & preserves) | Food Processing
+Punjab | Barnala | Textile-Towels | Textile
+Punjab | Bathinda | Citrus Fruits (Kinnow) | Agriculture
+Punjab | Bathinda | Honey | Agriculture
+Punjab | Faridkot | Basmati (Rice) | Agriculture
+Punjab | Faridkot | Agriculture Implements | Manufacturing
+Punjab | Fatehgarh Sahib | Forged Items | Manufacturing
+Punjab | Fazilka | Citrus Fruits (Kinnow) | Agriculture
+Punjab | Firozpur | Basmati (Rice) | Agriculture
+Punjab | Firozpur | Chillies | Agriculture
+Punjab | Gurdaspur | Foundry Cluster | Manufacturing
+Punjab | Gurdaspur | Jaggery | Agriculture
+Punjab | Hoshiarpur | Tractor & parts | Manufacturing
+Punjab | Hoshiarpur | Wood Inlay Products | Handicraft
+Punjab | Jalandhar | Sports Goods | Manufacturing
+Punjab | Jalandhar | Hand Tools | Manufacturing
+Punjab | Jalandhar | Leather | Handicraft
+Punjab | Kapurthala | Diesel engine and Auto Parts | Manufacturing
+Punjab | Ludhiana | Readymade Garments | Textile
+Punjab | Ludhiana | Engineering Goods | Manufacturing
+Punjab | Malerkotla | Metal Casting | Manufacturing
+Punjab | Malerkotla | Embroidery | Handloom
+Punjab | Mansa | Cotton Yarn | Textile
+Punjab | Moga | Agriculture Implements | Manufacturing
+Punjab | Pathankot | Litchi | Agriculture
+Punjab | Patiala | Embroidery Fabric - Phulkari | Handloom
+Punjab | Rupnagar | Maize | Agriculture
+Punjab | Sahibzada Ajit Singh Nagar | Engineering Goods | Manufacturing
+Punjab | Sahibzada Ajit Singh Nagar | Sculptures | Handicraft
+Punjab | Sangrur | Vegetable Oil | Food Processing
+Punjab | Shaheed Bhagat Singh Nagar | Jaggery | Food Processing
+Punjab | Sri Muktsar Sahib | Agriculture Implements | Manufacturing
+Punjab | Tarn Taran | Basmati (Rice) | Agriculture
+Punjab | Tarn Taran | Pears | Agriculture
+Sikkim | Gangtok | Tourism | Tourism
+Sikkim | Gangtok | Handloom and Handicraft | Handicraft
+Sikkim | Mangan | Buckwheat | Agriculture
+Sikkim | Mangan | Large Cardamom | Agriculture
+Sikkim | Mangan | Handloom and Handicraft | Handloom
+Sikkim | Pakyong | Floriculture | Agriculture
+Sikkim | Pakyong | Dalle Chillies | Agriculture
+Sikkim | Pakyong | Handloom and Handicraft | Handloom
+Sikkim | Soreng | Large Cardamom | Agriculture
+Sikkim | Soreng | Dalle Chillies | Agriculture
+Sikkim | Soreng | Handloom and Handicraft | Handloom
+Sikkim | Namchi | Tea | Agriculture
+Sikkim | Namchi | Dalle Chillies | Agriculture
+Sikkim | Namchi | Handloom and Handicraft | Handloom
+Sikkim | Gyalshing | Tourism | Tourism
+Sikkim | Gyalshing | Trout Fishing | Marine
+Sikkim | Gyalshing | Handloom and Handicraft | Handloom
+Gujarat | Ahmedabad | Terracotta | Handicraft
+Gujarat | Ahmedabad | Mata ni Pachedi / Saudagiri Block Print | Handloom
+Gujarat | Amreli | Beadwork | Handicraft
+Gujarat | Amreli | Peanut Based Products | Food Processing
+Gujarat | Anand | Agate Stone | Handicraft
+Gujarat | Anand | Milk based Products | Dairy
+Gujarat | Aravalli | Agro Processing | Food Processing
+Gujarat | Banaskantha | Soof Embroidery / Applique | Handloom
+Gujarat | Banaskantha | Granite and Marble Blocks | Manufacturing
+Gujarat | Bharuch | Sujani | Handloom
+Gujarat | Bhavnagar | Beadwork | Handicraft
+Gujarat | Bhavnagar | Dehydrated Vegetables (Onion) | Food Processing
+Gujarat | Botad | Ginning | Manufacturing
+Gujarat | Botad | Groundnuts / Peanuts | Agriculture
+Gujarat | Chhota Udaipur | Pithora Painting | Handicraft
+Gujarat | Chhota Udaipur | Furniture Products | Handicraft
+Gujarat | Dahod | Corn Products | Food Processing
+Gujarat | Dang | Nagli (finger millet) Products | Food Processing
+Gujarat | Dang | Strawberry & Strawberry Products | Food Processing
+Gujarat | Devbhumi Dwarka | Khambhaliya Shawl | Handloom
+Gujarat | Devbhumi Dwarka | Marine & Fisheries | Marine
+Gujarat | Gandhinagar | Wood work / Block Making | Handicraft
+Gujarat | Gandhinagar | Software and Financial Services | Others
+Gujarat | Gir Somnath | Marine & Fisheries | Marine
+Gujarat | Gir Somnath | Kesar Mango | Agriculture
+Gujarat | Sabarkantha | Terracotta | Handicraft
+Gujarat | Sabarkantha | Ceramic Tiles | Manufacturing
+Gujarat | Jamnagar | Bandhani | Handloom
+Gujarat | Jamnagar | Petrochemicals | Others
+Gujarat | Junagadh | Beadwork | Handicraft
+Gujarat | Junagadh | Peanut Based Products | Food Processing
+Gujarat | Kachchh | Handicraft Items | Handicraft
+Gujarat | Kachchh | Bhujodi Shawl weaving | Handloom
+Gujarat | Kheda | Agro Products | Food Processing
+Gujarat | Kheda | Mathia | Food Processing
+Gujarat | Mahisagar | Papaya Food Processing | Food Processing
+Gujarat | Mehsana | Dairy / Milk products | Dairy
+Gujarat | Mehsana | Cumin | Agriculture
+Gujarat | Morbi | Pottery | Handicraft
+Gujarat | Morbi | Ceramic Tiles & Sanitary Ware | Manufacturing
+Gujarat | Narmada | Bamboo Products | Handicraft
+Gujarat | Narmada | Banana | Agriculture
+Gujarat | Navsari | Warli | Handicraft
+Gujarat | Navsari | Mango (Hapus) | Agriculture
+Gujarat | Panchmahal | Turmeric | Agriculture
+Gujarat | Panchmahal | Plastic Products | Manufacturing
+Gujarat | Patan | Patan Patola (Double Ikat) | Handloom
+Gujarat | Porbandar | Marine (Queen Fish) | Marine
+Gujarat | Rajkot | Single Ikat weaving | Handicraft
+Gujarat | Rajkot | Engineering Goods / Machine products | Manufacturing
+Gujarat | Surat | Zari and Zardozi | Handicraft
+Gujarat | Surat | Sadeli | Handicraft
+Gujarat | Surendranagar | Single Ikat weaving | Handloom
+Gujarat | Surendranagar | Tangaliya Shawl | Handloom
+Gujarat | Tapi | Bamboo Products | Handicraft
+Gujarat | Tapi | Rice based products | Food Processing
+Gujarat | Vadodara | Pharmaceuticals | Others
+Gujarat | Vadodara | Engineering Products | Manufacturing
+Gujarat | Valsad | Chemical Products | Others
+Gujarat | Valsad | Mango | Agriculture
+Haryana | Ambala | Scientific Equipment | Manufacturing
+Haryana | Bhiwani | Milk Products | Dairy
+Haryana | Charkhi Dadri | Wooden Handicraft Items | Handicraft
+Haryana | Faridabad | Auto Components | Manufacturing
+Haryana | Fatehabad | Cotton & Agri-based products | Agriculture
+Haryana | Gurugram | Textile and Apparels | Textile
+Haryana | Hisar | Steel Products | Manufacturing
+Haryana | Jhajjar | Footwear | Manufacturing
+Haryana | Jind | Engineering Goods | Manufacturing
+Haryana | Kaithal | Food Processing (Rice Mill & Dairy Products) | Food Processing
+Haryana | Karnal | Ayurvedic Products | Others
+Haryana | Kurukshetra | Agri - Implements | Manufacturing
+Haryana | Kurukshetra | Tourism (Mahabharata) | Tourism
+Haryana | Mahendragarh | Mustard Oil | Food Processing
+Haryana | Nuh | Apparels | Textile
+Haryana | Palwal | Agriculture & Dairy Machinery | Manufacturing
+Haryana | Panchkula | Automobile Parts | Manufacturing
+Haryana | Panipat | Handloom and Textiles | Handloom
+Haryana | Rewari | Motorcycles | Manufacturing
+Haryana | Rohtak | Fasteners and Machine Tools | Manufacturing
+Haryana | Sirsa | Cotton Products (Balls, Swabs) | Textile
+Haryana | Sonipat | Food Processing | Food Processing
+Haryana | Yamunanagar | Plywood | Manufacturing
+Haryana | Yamunanagar | Metal Utensils | Manufacturing
+Madhya Pradesh | Agar Malwa | Oranges | Agriculture
+Madhya Pradesh | Alirajpur | Mahua | Food Processing
+Madhya Pradesh | Anuppur | Kodo Kutki | Agriculture
+Madhya Pradesh | Ashoknagar | Chanderi Handloom | Handloom
+Madhya Pradesh | Barwani | Ginger | Agriculture
+Madhya Pradesh | Balaghat | Chinnaur Rice | Agriculture
+Madhya Pradesh | Betul | Teak | Agriculture
+Madhya Pradesh | Bhind | Mustard | Agriculture
+Madhya Pradesh | Bhopal | Zari Zardozi | Handloom
+Madhya Pradesh | Bhopal | Jute Products | Handicraft
+Madhya Pradesh | Burhanpur | Banana | Agriculture
+Madhya Pradesh | Chhatarpur | Wooden Furniture | Handicraft
+Madhya Pradesh | Chhindwara | Oranges & Orange Products | Agriculture
+Madhya Pradesh | Damoh | Gram | Agriculture
+Madhya Pradesh | Datia | Jaggery | Agriculture
+Madhya Pradesh | Dewas | Bamboo | Handicraft
+Madhya Pradesh | Dhar | Bagh Prints | Handloom
+Madhya Pradesh | Dindori | Kodo Kutki | Agriculture
+Madhya Pradesh | Guna | Coriander | Agriculture
+Madhya Pradesh | Gwalior | Sandstone Tiles | Manufacturing
+Madhya Pradesh | Harda | Bamboo | Handicraft
+Madhya Pradesh | Narmadapuram | Sightseeing | Tourism
+Madhya Pradesh | Indore | Potato | Agriculture
+Madhya Pradesh | Jabalpur | Peas | Agriculture
+Madhya Pradesh | Jhabua | Kadaknath Chicken | Food Processing
+Madhya Pradesh | Katni | Cut Stone | Manufacturing
+Madhya Pradesh | Khandwa | Onion | Agriculture
+Madhya Pradesh | Khargone | Chilli | Agriculture
+Madhya Pradesh | Mandla | Kodo Kutki | Agriculture
+Madhya Pradesh | Mandsaur | Garlic | Agriculture
+Madhya Pradesh | Morena | Mustard Oil | Food Processing
+Madhya Pradesh | Narsinghpur | Toor Dal | Food Processing
+Madhya Pradesh | Neemuch | Coriander | Agriculture
+Madhya Pradesh | Niwari | Ginger | Agriculture
+Madhya Pradesh | Panna | Gooseberry | Agriculture
+Madhya Pradesh | Raisen | Basmati Rice | Agriculture
+Madhya Pradesh | Rajgarh | Orange | Agriculture
+Madhya Pradesh | Ratlam | Ratlami Namkeen | Food Processing
+Madhya Pradesh | Rewa | Bamboo | Handicraft
+Madhya Pradesh | Sagar | Farm Equipment | Manufacturing
+Madhya Pradesh | Satna | Tomato | Agriculture
+Madhya Pradesh | Sehore | Wooden Toys and Handicraft | Handicraft
+Madhya Pradesh | Seoni | Coriander (Cilantro) | Agriculture
+Madhya Pradesh | Shahdol | Turmeric | Agriculture
+Madhya Pradesh | Shajapur | Onion | Agriculture
+Madhya Pradesh | Sheopur | Guava | Agriculture
+Madhya Pradesh | Shivpuri | Cloth Jacket | Textile
+Madhya Pradesh | Sidhi | Carpet (Panja Dari) | Textile
+Madhya Pradesh | Singrauli | Kodo Kutki (Millet) | Agriculture
+Madhya Pradesh | Tikamgarh | Ginger | Agriculture
+Madhya Pradesh | Ujjain | Batik print | Textile
+Madhya Pradesh | Umaria | Mahua | Food Processing
+Madhya Pradesh | Vidisha | Farm Equipment | Manufacturing
+Maharashtra | Ahilyanagar | Cane Sugar | Manufacturing
+Maharashtra | Ahilyanagar | Dairy Products | Dairy
+Maharashtra | Akola | Cotton Ginning and pressing | Textile
+Maharashtra | Akola | Pulses (Daal) | Food Processing
+Maharashtra | Amravati | Textile | Textile
+Maharashtra | Amravati | Mandarin Orange | Agriculture
+Maharashtra | Chhatrapati Sambhajinagar | Marathwada Kesar Mango | Agriculture
+Maharashtra | Chhatrapati Sambhajinagar | Auto components | Manufacturing
+Maharashtra | Beed | Cotton and cotton seed oil | Manufacturing
+Maharashtra | Beed | Beed Custard Apple | Agriculture
+Maharashtra | Bhandara | Rice | Agriculture
+Maharashtra | Buldhana | Cotton Related Products | Agriculture
+Maharashtra | Chandrapur | Bamboo Products | Handicraft
+Maharashtra | Chandrapur | Rice | Agriculture
+Maharashtra | Dhule | Textile | Textile
+Maharashtra | Gadchiroli | Rice | Agriculture
+Maharashtra | Gadchiroli | Forest products | Agriculture
+Maharashtra | Gondia | Bamboo Articles | Handicraft
+Maharashtra | Gondia | Rice | Agriculture
+Maharashtra | Hingoli | Turmeric | Agriculture
+Maharashtra | Jalgaon | Jalgaon Banana | Agriculture
+Maharashtra | Jalgaon | Plastic PVC Pipes | Manufacturing
+Maharashtra | Jalna | Sweet Orange | Agriculture
+Maharashtra | Jalna | TMT Steel Bars | Manufacturing
+Maharashtra | Kolhapur | Kolhapur Jaggery | Food Processing
+Maharashtra | Kolhapur | Engineering | Manufacturing
+Maharashtra | Latur | Soyabean products | Food Processing
+Maharashtra | Latur | Pulses | Food Processing
+Maharashtra | Mumbai | Leather | Handicraft
+Maharashtra | Mumbai | Gems & Jewellery | Manufacturing
+Maharashtra | Mumbai Suburban | Gems & Jewellery | Manufacturing
+Maharashtra | Mumbai Suburban | Marine Produce | Marine
+Maharashtra | Nagpur | Nagpur Orange | Agriculture
+Maharashtra | Nagpur | Engineering | Manufacturing
+Maharashtra | Nanded | Soyabean products | Food Processing
+Maharashtra | Nanded | Spices | Agriculture
+Maharashtra | Nandurbar | Chilli powder | Food Processing
+Maharashtra | Nandurbar | Textile | Textile
+Maharashtra | Nashik | Paithani Sarees | Handloom
+Maharashtra | Nashik | Grapes / Raisins | Agriculture
+Maharashtra | Dharashiv | Pulses | Food Processing
+Maharashtra | Dharashiv | Sugar | Food Processing
+Maharashtra | Palghar | Dahanu Gholvad Chikoo (Sapota) | Agriculture
+Maharashtra | Palghar | Marine Produce | Marine
+Maharashtra | Parbhani | Gram | Agriculture
+Maharashtra | Parbhani | Jaggery | Agriculture
+Maharashtra | Pune | Engineering Goods | Manufacturing
+Maharashtra | Pune | Frozen Food | Food Processing
+Maharashtra | Raigad | Marine Produce | Marine
+Maharashtra | Raigad | Iron and Steel | Manufacturing
+Maharashtra | Ratnagiri | Alphonso Mangoes | Agriculture
+Maharashtra | Ratnagiri | Marine Produce | Marine
+Maharashtra | Sangli | Turmeric | Agriculture
+Maharashtra | Sangli | Pump Spares | Manufacturing
+Maharashtra | Satara | Strawberries | Agriculture
+Maharashtra | Satara | Jaggery | Agriculture
+Maharashtra | Sindhudurg | Vengurla Cashew | Agriculture
+Maharashtra | Sindhudurg | Devgad Alphonso Mango | Agriculture
+Maharashtra | Solapur | Solapur Terry Towel | Textile
+Maharashtra | Solapur | Pomegranate | Agriculture
+Maharashtra | Thane | Garments & Textiles | Textile
+Maharashtra | Thane | Millets | Agriculture
+Maharashtra | Wardha | Cotton Yarn | Textile
+Maharashtra | Wardha | Waigaon Turmeric | Agriculture
+Maharashtra | Washim | Soyabean products | Food Processing
+Maharashtra | Washim | Cotton related products & Textiles | Textile
+Maharashtra | Yavatmal | Cotton Ginning and pressing | Textile
+Maharashtra | Yavatmal | Dolomite and Limestone | Manufacturing
+Rajasthan | Ajmer | Granite and Marble Products | Manufacturing
+Rajasthan | Alwar | Automobile Parts | Manufacturing
+Rajasthan | Balotra | Textile Products | Textile
+Rajasthan | Banswara | Marble Products | Manufacturing
+Rajasthan | Baran | Garlic Products | Agriculture
+Rajasthan | Barmer | Kasheedakari (embroidery) | Handloom
+Rajasthan | Beawar | Quartz and Feldspar Powder | Manufacturing
+Rajasthan | Bharatpur | Agro Based Products | Food Processing
+Rajasthan | Bhilwara | Textile Products | Textile
+Rajasthan | Bikaner | Bikaneri Namkeen | Food Processing
+Rajasthan | Bundi | Rice | Agriculture
+Rajasthan | Chittorgarh | Granite and Marble Products | Manufacturing
+Rajasthan | Churu | Wood Products | Handicraft
+Rajasthan | Dausa | Stone Products | Manufacturing
+Rajasthan | Didwana-Kuchaman | Marble & Granite Products | Manufacturing
+Rajasthan | Deeg | Stone Based Products | Manufacturing
+Rajasthan | Dholpur | Stone Based Products | Manufacturing
+Rajasthan | Dungarpur | Granite Products | Manufacturing
+Rajasthan | Hanumangarh | Agro Based Products | Agriculture
+Rajasthan | Jaipur | Gems & Jewellery | Manufacturing
+Rajasthan | Jaisalmer | Yellow Stone Products | Manufacturing
+Rajasthan | Jalore | Granite Products | Manufacturing
+Rajasthan | Jhalawar | Kota Stone Products | Manufacturing
+Rajasthan | Jhunjhunu | Wooden Handicraft Products | Handicraft
+Rajasthan | Jodhpur | Wooden Furniture Products | Handicraft
+Rajasthan | Karauli | Sandstone Products | Manufacturing
+Rajasthan | Khairthal-Tijara | Automobile Parts | Manufacturing
+Rajasthan | Kota | Kota Doria | Handloom
+Rajasthan | Kotputli-Behror | Automobile Parts | Manufacturing
+Rajasthan | Nagaur | Pan Methi and Spices Processing | Food Processing
+Rajasthan | Pali | Textile Products | Textile
+Rajasthan | Phalodi | Sonamukhi (senna) Products | Food Processing
+Rajasthan | Pratapgarh | Thewa Jewellery | Handicraft
+Rajasthan | Rajsamand | Granite and Marble Products | Manufacturing
+Rajasthan | Salumber | Quartz | Manufacturing
+Rajasthan | Sawai Madhopur | Marble Products | Manufacturing
+Rajasthan | Sikar | Wooden Furniture Products | Handicraft
+Rajasthan | Sirohi | Marble Products | Handicraft
+Rajasthan | Sri Ganganagar | Mustard Oil | Food Processing
+Rajasthan | Tonk | Slate Stone Products | Manufacturing
+Rajasthan | Udaipur | Marble and Granite Products | Manufacturing
+Tamil Nadu | Ariyalur | Cashew Processing | Food Processing
+Tamil Nadu | Chengalpattu | Automobile products | Manufacturing
+Tamil Nadu | Chennai | Engineering and Auto components | Manufacturing
+Tamil Nadu | Coimbatore | Motor Pumps | Manufacturing
+Tamil Nadu | Cuddalore | Cashew Nuts | Agriculture
+Tamil Nadu | Dharmapuri | Ready Made Garments | Textile
+Tamil Nadu | Dindigul | Coir Pith Blocks | Manufacturing
+Tamil Nadu | Dindigul | Garlic | Agriculture
+Tamil Nadu | Erode | Handloom and Powerloom products | Textile
+Tamil Nadu | Erode | Turmeric | Agriculture
+Tamil Nadu | Kallakurichi | Rice Products | Food Processing
+Tamil Nadu | Kancheepuram | Silk | Handloom
+Tamil Nadu | Kancheepuram | Textile Garments | Textile
+Tamil Nadu | Kanniyakumari | Cashew nuts | Agriculture
+Tamil Nadu | Karur | Textiles - Home Made Ups | Textile
+Tamil Nadu | Krishnagiri | Mango - Food Processing | Food Processing
+Tamil Nadu | Madurai | Readymade Garments | Textile
+Tamil Nadu | Mayiladuthurai | Rice | Agriculture
+Tamil Nadu | Mayiladuthurai | Coconut | Agriculture
+Tamil Nadu | Nagapattinam | Marine foods | Marine
+Tamil Nadu | Namakkal | Poultry feed and products | Agriculture
+Tamil Nadu | The Nilgiris | Tea | Agriculture
+Tamil Nadu | Perambalur | Handicraft Products | Handicraft
+Tamil Nadu | Perambalur | Maize | Agriculture
+Tamil Nadu | Pudukkottai | Engineering Products | Manufacturing
+Tamil Nadu | Pudukkottai | Cashew | Agriculture
+Tamil Nadu | Ramanathapuram | Marine Foods | Marine
+Tamil Nadu | Ramanathapuram | Dry Fish | Marine
+Tamil Nadu | Ranipet | Leather products | Handicraft
+Tamil Nadu | Salem | Silver Jewellery | Handicraft
+Tamil Nadu | Salem | Salem Silk | Handloom
+Tamil Nadu | Sivaganga | Coir Products | Handicraft
+Tamil Nadu | Sivaganga | Miniature Cucumber (Gherkin) | Agriculture
+Tamil Nadu | Tenkasi | Coir pith block | Handicraft
+Tamil Nadu | Thanjavur | Handicraft & Handloom | Handicraft
+Tamil Nadu | Thanjavur | Coconuts | Agriculture
+Tamil Nadu | Theni | Textile Made Ups | Textile
+Tamil Nadu | Theni | Banana | Agriculture
+Tamil Nadu | Thiruvallur | Engineering and Auto components | Manufacturing
+Tamil Nadu | Tiruvarur | Agriculture Products | Agriculture
+Tamil Nadu | Tiruchirappalli | Leather Products | Handicraft
+Tamil Nadu | Tiruchirappalli | Engineering Products | Manufacturing
+Tamil Nadu | Tirunelveli | Readymade Garments | Textile
+Tamil Nadu | Tirupathur | Leather products | Handicraft
+Tamil Nadu | Tiruppur | Hosiery Garments | Textile
+Tamil Nadu | Tiruvannamalai | Edible Oil | Food Processing
+Tamil Nadu | Thoothukudi | Marine Foods | Marine
+Tamil Nadu | Vellore | Leather Products | Handicraft
+Tamil Nadu | Viluppuram | Rice | Agriculture
+Tamil Nadu | Virudhunagar | Gauze Cloth | Textile
+Tamil Nadu | Virudhunagar | Sivakasi Crackers | Manufacturing
+Telangana | Adilabad | Cotton Bales | Textile
+Telangana | Bhadradri Kothagudem | Chillies | Agriculture
+Telangana | Hyderabad | Studded gold jewellery | Manufacturing
+Telangana | Jagtial | Mango | Agriculture
+Telangana | Jangaon | Brass Artifacts | Handicraft
+Telangana | Jayashankar Bhupalpally | Chillies | Agriculture
+Telangana | Jogulamba Gadwal | Groundnut | Agriculture
+Telangana | Kamareddy | Soyabean | Agriculture
+Telangana | Karimnagar | Silver filigree | Handicraft
+Telangana | Karimnagar | Granites | Manufacturing
+Telangana | Khammam | Chillies | Agriculture
+Telangana | Khammam | Granite | Manufacturing
+Telangana | Kumuram Bheem Asifabad | Millets | Agriculture
+Telangana | Mahabubnagar | Mango (Banganapalle) | Agriculture
+Telangana | Mancherial | Mango | Agriculture
+Telangana | Medak | Tomato processed products | Food Processing
+Telangana | Medchal Malkajgiri | Pharmaceuticals & Biotech Products | Manufacturing
+Telangana | Mahabubabad | Chillies | Agriculture
+Telangana | Mulugu | Chillies | Agriculture
+Telangana | Nagarkurnool | Mango | Agriculture
+Telangana | Nalgonda | Cotton | Textile
+Telangana | Narayanpet | Narayanpet Cotton & Silk Sarees | Handloom
+Telangana | Narayanpet | Custard Apple (Pulp) | Food Processing
+Telangana | Nirmal | Cotton Bales | Textile
+Telangana | Nizamabad | Turmeric | Agriculture
+Telangana | Peddapalli | Rice based products | Food Processing
+Telangana | Rajanna Sircilla | Fisheries | Marine
+Telangana | Ranga Reddy | Biscuits & Confectionery | Food Processing
+Telangana | Sangareddy | Engineering Products | Manufacturing
+Telangana | Siddipet | Gollabhama Sarees | Handloom
+Telangana | Siddipet | Cheriyal Paintings | Handicraft
+Telangana | Suryapet | Cement | Manufacturing
+Telangana | Vikarabad | Fuller's Earth / Bentonite | Manufacturing
+Telangana | Wanaparthy | Groundnut | Agriculture
+Telangana | Warangal | Warangal Durries | Textile
+Telangana | Hanumakonda | Granite Slabs | Manufacturing
+Telangana | Yadadri Bhuvanagiri | Pochampally Ikat Handloom Products | Handloom
+Tripura | Dhalai | Queen Pineapple and Pineapple Based Products | Agriculture
+Tripura | Gomati | Risa | Handloom
+Tripura | Gomati | Matabari Peda | Food Processing
+Tripura | Khowai | Scented Rice | Agriculture
+Tripura | North Tripura | Agar Products | Manufacturing
+Tripura | Sepahijala | Wood and Bamboo based Handicraft Items | Handicraft
+Tripura | Sepahijala | Tripura Silk | Textile
+Tripura | South Tripura | Cashew Nut | Agriculture
+Tripura | Unakoti | Tea | Agriculture
+Tripura | West Tripura | Bamboo based products | Handicraft
+Uttarakhand | Almora | Bal Mithai | Food Processing
+Uttarakhand | Bageshwar | Copper based products | Handicraft
+Uttarakhand | Chamoli | Nettle based products | Food Processing
+Uttarakhand | Champawat | Himalayan Honey | Agriculture
+Uttarakhand | Dehradun | Bakery | Food Processing
+Uttarakhand | Haridwar | Jaggery | Food Processing
+Uttarakhand | Nainital | Aipan Products | Handicraft
+Uttarakhand | Pauri Garhwal | Herbal Products | Agriculture
+Uttarakhand | Pithoragarh | Woollen Products | Handloom
+Uttarakhand | Rudraprayag | Wood Crafts (Temple replicas) | Handicraft
+Uttarakhand | Tehri Garhwal | Natural fibre | Textile
+Uttarakhand | Udham Singh Nagar | Moonj Grass products | Handicraft
+Uttarakhand | Uttarkashi | Red Rice | Agriculture
+Uttar Pradesh | Agra | Leather Products | Handicraft
+Uttar Pradesh | Aligarh | Metal Handicraft | Handicraft
+Uttar Pradesh | Ambedkar Nagar | Textile Products | Textile
+Uttar Pradesh | Amethi | Moonj products | Handicraft
+Uttar Pradesh | Amroha | Musical Instruments (Dholak) | Manufacturing
+Uttar Pradesh | Auraiya | Desi Ghee and Milk Products | Dairy
+Uttar Pradesh | Ayodhya | Jaggery Products | Food Processing
+Uttar Pradesh | Azamgarh | Black Pottery Artefacts | Handicraft
+Uttar Pradesh | Baghpat | Home Decorative Goods | Manufacturing
+Uttar Pradesh | Bahraich | Wheat Stalk Handicrafts | Handicraft
+Uttar Pradesh | Ballia | Bindi (Tikuli) | Handicraft
+Uttar Pradesh | Balrampur | Pulses Processing | Food Processing
+Uttar Pradesh | Banda | Shajar Stone Craft | Handicraft
+Uttar Pradesh | Barabanki | Handloom and Textile Products | Textile
+Uttar Pradesh | Bareilly | Zari and Zardozi | Handicraft
+Uttar Pradesh | Basti | Wooden Crafts | Handicraft
+Uttar Pradesh | Bhadohi | Carpet (Dari) | Handicraft
+Uttar Pradesh | Bijnor | Wood Craft | Handicraft
+Uttar Pradesh | Budaun | Zari and Zardozi | Handicraft
+Uttar Pradesh | Bulandshahr | Ceramic Products | Manufacturing
+Uttar Pradesh | Chandauli | Zari-Zardozi | Handicraft
+Uttar Pradesh | Chitrakoot | Wooden Toys and Wood Art Products | Handicraft
+Uttar Pradesh | Deoria | Decorative Products | Handicraft
+Uttar Pradesh | Etah | Ghungroo, Bells and Brass Products | Manufacturing
+Uttar Pradesh | Etawah | Textile Products and Garment Embroidery | Textile
+Uttar Pradesh | Farrukhabad | Textile Printing | Textile
+Uttar Pradesh | Fatehpur | Bedsheets | Textile
+Uttar Pradesh | Firozabad | Glassware | Manufacturing
+Uttar Pradesh | Gautam Buddha Nagar | Readymade Garments | Textile
+Uttar Pradesh | Ghaziabad | Engineering goods | Manufacturing
+Uttar Pradesh | Ghazipur | Jute Wall hangings | Handicraft
+Uttar Pradesh | Gonda | Food Processing | Food Processing
+Uttar Pradesh | Gorakhpur | Terracotta | Handicraft
+Uttar Pradesh | Hamirpur | Shoes | Manufacturing
+Uttar Pradesh | Hapur | Home Decorative Goods | Manufacturing
+Uttar Pradesh | Hardoi | Handloom Products | Handloom
+Uttar Pradesh | Hathras | Hing (Asafoetida) Processing | Food Processing
+Uttar Pradesh | Jalaun | Handmade Paper Art | Handicraft
+Uttar Pradesh | Jaunpur | Woollen Carpets (Dari) | Textile
+Uttar Pradesh | Jhansi | Soft Toys | Manufacturing
+Uttar Pradesh | Kannauj | Perfume (Attar) and Incense | Manufacturing
+Uttar Pradesh | Kanpur Dehat | Zinc Utensils | Manufacturing
+Uttar Pradesh | Kanpur Nagar | Leather Products | Handicraft
+Uttar Pradesh | Kasganj | Zari Zardozi | Handicraft
+Uttar Pradesh | Kaushambi | Banana and Guava Processing | Food Processing
+Uttar Pradesh | Kushinagar | Banana Fibre Products | Handicraft
+Uttar Pradesh | Lakhimpur Kheri | Tribal craft | Handicraft
+Uttar Pradesh | Lalitpur | Zari Silk Sarees | Handloom
+Uttar Pradesh | Lucknow | Chikankari & Zari Zardozi | Handicraft
+Uttar Pradesh | Maharajganj | Furniture | Manufacturing
+Uttar Pradesh | Mahoba | Gaura Stone Craft | Handicraft
+Uttar Pradesh | Mainpuri | Tarkashi Art | Handicraft
+Uttar Pradesh | Mathura | Costumes of Thakurji (deity dress) | Handicraft
+Uttar Pradesh | Mau | Powerloom Textile | Textile
+Uttar Pradesh | Meerut | Sports Goods | Manufacturing
+Uttar Pradesh | Mirzapur | Brass Metal Industry | Manufacturing
+Uttar Pradesh | Moradabad | Metal Craft | Handicraft
+Uttar Pradesh | Muzaffarnagar | Jaggery Products | Food Processing
+Uttar Pradesh | Pilibhit | Flute and Wooden Products | Handicraft
+Uttar Pradesh | Pratapgarh | Aamla Products | Food Processing
+Uttar Pradesh | Prayagraj | Moonj products | Handicraft
+Uttar Pradesh | Raebareli | Wood Work | Handicraft
+Uttar Pradesh | Rampur | Applique and Zari Patch Work | Handicraft
+Uttar Pradesh | Saharanpur | Wood Carving | Handicraft
+Uttar Pradesh | Sambhal | Horn-Bone Handicraft | Handicraft
+Uttar Pradesh | Sant Kabir Nagar | Brass Utensils | Manufacturing
+Uttar Pradesh | Shahjahanpur | Zari and Zardozi | Handicraft
+Uttar Pradesh | Shamli | Rim, Axle and Iron Work | Manufacturing
+Uttar Pradesh | Shravasti | Tribal craft and Furniture | Handicraft
+Uttar Pradesh | Siddharthnagar | Kala Namak Rice | Agriculture
+Uttar Pradesh | Sitapur | Carpets (Dari) | Textile
+Uttar Pradesh | Sonbhadra | Carpets | Textile
+Uttar Pradesh | Sultanpur | Moonj Products | Handicraft
+Uttar Pradesh | Unnao | Zari Zardozi | Handicraft
+Uttar Pradesh | Varanasi | Wooden Lacquerware & Toys | Handicraft
+West Bengal | Alipurduar | Wooden Furniture | Handicraft
+West Bengal | Bankura | Terracotta | Handicraft
+West Bengal | Bankura | Baluchari | Handloom
+West Bengal | Birbhum | Santiniketan Leather goods | Handicraft
+West Bengal | Birbhum | Kantha | Handloom
+West Bengal | Cooch Behar | Sital pati (mats) | Handicraft
+West Bengal | Cooch Behar | Mekhla dress materials | Handloom
+West Bengal | Dakshin Dinajpur | Wooden Mask & Wall Hanging | Handicraft
+West Bengal | Dakshin Dinajpur | Bamboo Craft | Handicraft
+West Bengal | Darjeeling | Darjeeling Tea | Agriculture
+West Bengal | Darjeeling | Darjeeling Honey | Food Processing
+West Bengal | Hooghly | Dhaniakhali Handloom Saree | Handloom
+West Bengal | Hooghly | Chikan Embroidery | Handloom
+West Bengal | Howrah | Gems & Jewellery | Handicraft
+West Bengal | Howrah | Engineering Goods | Manufacturing
+West Bengal | Jalpaiguri | Wood Carving | Handicraft
+West Bengal | Jalpaiguri | Tea | Agriculture
+West Bengal | Jhargram | Sabai grass Handicraft | Handicraft
+West Bengal | Jhargram | Sal leaf products | Manufacturing
+West Bengal | Kalimpong | Orchids & Flowers | Agriculture
+West Bengal | Kalimpong | Large Cardamom | Agriculture
+West Bengal | Kolkata | Leather goods | Handicraft
+West Bengal | Kolkata | Readymade Garments | Textile
+West Bengal | Malda | Silk and Silk products | Textile
+West Bengal | Malda | Makhana | Agriculture
+West Bengal | Murshidabad | Murshidabad Silk Saree / Scarf | Handloom
+West Bengal | Murshidabad | Mango and processed products | Food Processing
+West Bengal | Nadia | Tangail, Jamdani & Shantipur Sarees | Handloom
+West Bengal | Nadia | Clay Dolls (Krishnanagar) | Handicraft
+West Bengal | North 24 Parganas | Jute diversified products | Handicraft
+West Bengal | Paschim Bardhaman | Refractory bricks & ceramics | Manufacturing
+West Bengal | Paschim Medinipur | Patachitra | Handicraft
+West Bengal | Paschim Medinipur | Madur (Mat) products | Handicraft
+West Bengal | Purba Bardhaman | Dokra | Handicraft
+West Bengal | Purba Bardhaman | Tangail & Jamdani Sarees | Handloom
+West Bengal | Purba Medinipur | Patachitra | Handicraft
+West Bengal | Purba Medinipur | Processed cashew nuts | Food Processing
+West Bengal | Purulia | Lac & Lac Products | Handicraft
+West Bengal | Purulia | Chhau Mask | Handicraft
+West Bengal | South 24 Parganas | Leather Goods | Handicraft
+West Bengal | South 24 Parganas | Marine Products | Marine
+West Bengal | Uttar Dinajpur | Jute diversified products | Handicraft
+West Bengal | Uttar Dinajpur | Tulaipanji Rice (Aromatic) | Agriculture
