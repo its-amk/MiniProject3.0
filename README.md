@@ -12,6 +12,7 @@ A full-stack web platform that connects **Mysuru**, **Salem** and **Dhanbad** to
 ![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2-D71F00)
 ![Tests](https://img.shields.io/badge/tests-10%20passing-2ea44f)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 <img src="docs/screenshots/home.jpg" alt="Heritage Skills Portal home page" width="900">
 
@@ -34,6 +35,7 @@ A full-stack web platform that connects **Mysuru**, **Salem** and **Dhanbad** to
 - [Testing](#testing)
 - [Roadmap](#roadmap)
 - [Acknowledgements](#acknowledgements)
+- [License](#license)
 
 ---
 
@@ -331,6 +333,12 @@ python -m pytest -q
 - **Visvesvaraya Technological University** and the **Department of CSE, CMR Institute of Technology, Bengaluru**
 - Government of India public data: **GI Registry**, **DPIIT ODOP**, **IGOD**, **Incredible India** and the **NIC district portals**
 - Open-source projects: React, Vite, Flask, SQLAlchemy, Framer Motion, Lenis, d3 and topojson
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) © 2026 Abdul Malik.
 
 <div align="center">
 <sub>Made with care for the crafts of Mysuru, Salem and Dhanbad.</sub>
