@@ -183,8 +183,8 @@ export default function District() {
           <Reveal delay={0.1} className="locator">
             <span className="eyebrow">Where it sits</span>
             <h3 style={{ margin: ".5rem 0 1rem" }}>{g.name} is in {g.state}</h3>
-            {states.data ? <IndiaMap states={states.data.items} highlight={state?.slug} compact /> : <div className="skeleton" style={{ height: 300 }} />}
-            <p className="small muted" style={{ marginTop: ".8rem" }}>Map of India (simplified). The highlighted state is {g.state}.</p>
+            {states.data ? <IndiaMap states={states.data.items} highlight={state?.slug} focus={state?.slug} compact /> : <div className="skeleton" style={{ height: 300 }} />}
+            <p className="small muted" style={{ marginTop: ".8rem" }}>{g.state} with its districts; {g.name} is highlighted in gold.</p>
           </Reveal>
         </div>
         {state?.quote && <StateVoice state={state} />}

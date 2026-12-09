@@ -9,7 +9,8 @@ import { Icon, ease } from "./kit";
 import { Magnetic } from "./motion";
 import { sceneColors, stateTheme, themeVars } from "../themes";
 
-const pt = (slug) => (MAP.states[slug]?.m || MAP.states[slug]?.c || [500, 500]);
+const CITY_OF = { karnataka: "mysuru", "tamil-nadu": "salem", jharkhand: "dhanbad" };
+const pt = (slug) => (MAP.cities?.[CITY_OF[slug]] || MAP.states[slug]?.m || MAP.states[slug]?.c || [500, 500]);
 
 export default function Journey({ states, places = [] }) {
   const placeOf = Object.fromEntries(places.map((p) => [p.state_slug, p]));
