@@ -874,3 +874,90 @@ h1, h2, h3, h4 { font-family: var(--lang-font, var(--display)), var(--display), 
 .why-card h3 { font-family: var(--serif); font-size: 1.8rem; margin: .3rem 0 .5rem; }
 .flow.flow-4 { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .place-doors, .why-grid, .flow.flow-4 { grid-template-columns: 1fr; } .pd-cta { opacity: 1; transform: none; } }
+
+/* ============================================================ v8 — performance */
+/* Background blur is very expensive to draw; keep it only on the top menu. */
+*:not(.nav):not(.nav *) { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.hero-chip { background: rgba(255, 252, 245, .96) !important; }
+.cinema-badge, .cinema-known, .pd-meta span { background-color: rgba(20, 10, 6, .45); }
+.hs-caption { background: rgba(255, 252, 245, .94) !important; }
+/* Don't draw sections the visitor can't see yet. */
+section.section, .band, .chapter-block { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+/* Hint the GPU only for things that actually move. */
+.marquee-track, .dust i { will-change: transform; }
+
+/* ============================================================ v9 — Indian layer */
+/* Hero dancers */
+.hero { isolation: isolate; }
+.hero-dancers { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.hd-glow { position: absolute; left: 50%; bottom: -30%; width: 120%; height: 70%; transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(233, 160, 40, .22), rgba(233, 160, 40, 0) 70%); }
+.hero-dancers .dancer { position: absolute; bottom: 0; height: min(66vh, 600px); width: auto; opacity: .24; }
+.hd-1 { left: -3%; }
+.hd-2 { left: 41%; height: min(40vh, 360px) !important; opacity: .2 !important; }
+.hd-3 { right: -4%; scale: -1 1; }
+@media (max-width: 900px) { .hd-2 { display: none; } .hero-dancers .dancer { opacity: .16; height: 46vh; } }
+
+.dancer * { transform-box: view-box; }
+.hero-dancers .dancer { will-change: transform; contain: layout paint; }
+.hero-dancers .dancer { animation: d-bob 1.2s var(--dly, 0s) ease-in-out infinite; }
+.d-head { transform-origin: 110px 60px; animation: d-attami 2.4s var(--dly, 0s) ease-in-out infinite; }
+.d-fan { transform-origin: 110px 130px; animation: d-fan 2.4s var(--dly, 0s) ease-in-out infinite; }
+.d-arm-l { transform-origin: 84px 74px; }
+.d-arm-r { transform-origin: 136px 74px; }
+.pose-0 .d-arm-l { animation: d-arm-l 4.8s var(--dly, 0s) ease-in-out infinite; }
+.pose-0 .d-arm-r { animation: d-arm-r 4.8s var(--dly, 0s) ease-in-out infinite; }
+.pose-1 .d-arm-l { animation: d-arm-r2 4.8s var(--dly, 0s) ease-in-out infinite; }
+.pose-1 .d-arm-r { animation: d-arm-l2 4.8s var(--dly, 0s) ease-in-out infinite; }
+.pose-2 .d-arm-l { animation: d-arm-l 3.6s var(--dly, 0s) ease-in-out infinite reverse; }
+.pose-2 .d-arm-r { animation: d-arm-r 3.6s var(--dly, 0s) ease-in-out infinite reverse; }
+@keyframes d-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@keyframes d-attami { 0%, 40%, 100% { transform: translateX(0); } 50% { transform: translateX(-4px); } 60% { transform: translateX(4px); } 70% { transform: translateX(0); } }
+@keyframes d-fan { 0%, 100% { transform: rotate(-2deg) scaleX(1); } 50% { transform: rotate(2deg) scaleX(1.05); } }
+@keyframes d-arm-l { 0%, 20%, 100% { transform: rotate(0); } 35%, 55% { transform: rotate(52deg); } 70% { transform: rotate(-14deg); } }
+@keyframes d-arm-r { 0%, 45%, 100% { transform: rotate(0); } 60%, 80% { transform: rotate(-52deg); } 90% { transform: rotate(12deg); } }
+@keyframes d-arm-l2 { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(20deg); } }
+@keyframes d-arm-r2 { 0%, 100% { transform: rotate(30deg); } 50% { transform: rotate(-20deg); } }
+.paused *, .paused { animation-play-state: paused !important; }
+
+/* Marigold toran across the top of the hero */
+.toran { position: absolute; left: 0; right: 0; top: 0; height: 62px; overflow: hidden; z-index: 2; pointer-events: none; }
+.toran svg { width: 100%; height: 100%; overflow: visible; }
+.toran svg { transform-origin: 50% 0; animation: t-sway-all 5s ease-in-out infinite; will-change: transform; }
+@keyframes t-sway-all { 0%, 100% { transform: translateX(-6px) skewX(-1.5deg); } 50% { transform: translateX(6px) skewX(1.5deg); } }
+@media (max-width: 600px) { .toran { height: 46px; } }
+.hero { padding-top: calc(clamp(3rem, 7vw, 6rem) + 30px); }
+
+/* Slowly turning mandala behind the hero card */
+.mandala { position: absolute; color: rgba(180, 83, 42, .22); animation: m-spin 90s linear infinite; pointer-events: none; will-change: transform; }
+.hero .mandala { width: min(46vw, 620px); right: 2%; top: 50%; margin-top: calc(min(46vw, 620px) / -2); z-index: -1; }
+@keyframes m-spin { to { transform: rotate(360deg); } }
+
+/* Marigold petals drifting down */
+.petals { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+.petals i { position: absolute; top: -20px; width: 12px; height: 8px; border-radius: 60% 60% 60% 60% / 80% 80% 40% 40%; opacity: .75;
+  animation-name: petal-fall; animation-timing-function: linear; animation-iteration-count: infinite; will-change: transform; }
+@keyframes petal-fall { 0% { transform: translate(0, -20px) rotate(0); } 50% { transform: translate(40px, 45vh) rotate(200deg); } 100% { transform: translate(-20px, 95vh) rotate(420deg); } }
+
+/* Regional greeting */
+.greeting { display: inline-flex; min-width: 210px; height: 2.2rem; align-items: center; vertical-align: middle; margin-left: .8rem; }
+.greeting span { display: inline-flex; align-items: baseline; gap: .5rem; }
+.greeting b { font-family: var(--lang-font, var(--display)); font-size: 1.25rem; color: var(--maroon); letter-spacing: 0; }
+.greeting small { font-size: .66rem; letter-spacing: .12em; color: var(--ink-3); text-transform: uppercase; }
+
+/* Kolam divider between sections */
+.kolam { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 1rem auto; max-width: 560px; padding: 0 1.5rem; }
+.kolam span { flex: 1; height: 14px; background: radial-gradient(circle, #c9973f 1.6px, transparent 2px) 0 50% / 14px 14px repeat-x; opacity: .8; }
+.kolam i { width: 34px; height: 34px; border: 2px solid #b4532a; transform: rotate(45deg); border-radius: 6px; position: relative;
+  box-shadow: inset 0 0 0 5px #fbf6ec, inset 0 0 0 7px #e3b04b; animation: k-turn 12s linear infinite; }
+@keyframes k-turn { to { transform: rotate(405deg); } }
+
+/* Temple-border band under the nav and on the footer */
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 18px; z-index: 2;
+  background: linear-gradient(135deg, #8f1d2c 25%, transparent 25%) -9px 0 / 18px 18px,
+              linear-gradient(225deg, #8f1d2c 25%, transparent 25%) -9px 0 / 18px 18px,
+              linear-gradient(#e3b04b, #e3b04b) 0 100% / 100% 4px no-repeat; opacity: .85; }
+@media (prefers-reduced-motion: reduce) { .dancer *, .toran svg, .mandala, .kolam i, .petals { animation: none !important; } }
+/* Paint each hero scene once and let the GPU scale/fade it. */
+.hs-layer { will-change: transform, opacity; contain: strict; }
+.petals i { contain: strict; }

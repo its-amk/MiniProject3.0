@@ -43,8 +43,8 @@ function CinemaHero({ g, state, capitalOf, position, motif, th, lead }) {
           </motion.div>
           <h1 className="cinema-title" aria-label={g.name}>
             {letters.map((ch, i) => (
-              <motion.span key={i} aria-hidden="true" initial={{ opacity: 0, y: "60%", rotateX: -80, filter: "blur(8px)" }}
-                animate={{ opacity: 1, y: 0, rotateX: 0, filter: "blur(0px)" }} transition={{ duration: 1.1, ease, delay: 0.45 + i * 0.045 }}>
+              <motion.span key={i} aria-hidden="true" initial={{ opacity: 0, y: "60%", rotateX: -80 }}
+                animate={{ opacity: 1, y: 0, rotateX: 0 }} transition={{ duration: 1.1, ease, delay: 0.45 + i * 0.045 }}>
                 {ch === " " ? " " : ch}
               </motion.span>
             ))}

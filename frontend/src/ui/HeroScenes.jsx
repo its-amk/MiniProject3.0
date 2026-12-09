@@ -32,7 +32,7 @@ export default function HeroScenes({ mx, my }) {
   return (
     <motion.div className="hero-art hero-scenes" style={{ rotateX: rx, rotateY: ry, transformPerspective: 1200 }}>
       <AnimatePresence initial={false}>
-        <motion.div key={i} className="hs-layer" initial={{ opacity: 0, scale: 1.15, filter: "blur(6px)" }} animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
+        <motion.div key={i} className="hs-layer" initial={{ opacity: 0, scale: 1.15 }} animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.98 }} transition={{ duration: 1.4, ease }}>
           <Art motif={motif} colors={sceneColors(stateTheme(st))} title={name} />
         </motion.div>

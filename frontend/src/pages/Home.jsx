@@ -10,6 +10,7 @@ import { Counter, Icon, Reveal, SkeletonGrid, Stagger, ease, item } from "../ui/
 import { Dust, Magnetic, SplitText, useMouseParallax } from "../ui/motion";
 import { useI18n } from "../i18n";
 import { ProductCard } from "../ui/products";
+import { Greeting, HeroDancers, Kolam, Mandala, Petals, Toran } from "../ui/indian";
 import { districtTheme, sceneColors, themeVars } from "../themes";
 
 export const PLACE_ORDER = ["mysuru", "salem", "dhanbad"];
@@ -70,7 +71,7 @@ function PlaceSpotlight({ places, states, dest, skills }) {
               <span className="badge cinema-badge">{p.state}</span>
               {p.lead_product && <span className="badge cinema-badge theme-chip"><i style={{ background: th.secondary }} />Known for {p.lead_product}</span>}
             </motion.div>
-            <motion.h3 variants={{ h: { opacity: 0, y: 40, filter: "blur(10px)" }, s: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.9, ease } } }}>{p.name}</motion.h3>
+            <motion.h3 variants={{ h: { opacity: 0, y: 40 }, s: { opacity: 1, y: 0, transition: { duration: 0.9, ease } } }}>{p.name}</motion.h3>
             {st?.quote && <motion.blockquote className="sspot-quote" variants={{ h: { opacity: 0, y: 14 }, s: { opacity: 1, y: 0 } }}>
               <span dir="auto" lang="und">“{st.quote.text}”</span><small>{st.quote.en} — {st.language}</small>
             </motion.blockquote>}
@@ -158,12 +159,16 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <Dust />
+        <HeroDancers />
+        <Mandala />
+        <Toran />
+        <Petals />
         <div className="container hero-grid">
           <div>
             <motion.span className="eyebrow" initial={{ opacity: 0, x: -10 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.8, ease }}>
               Mysuru · Salem · Dhanbad
             </motion.span>
+            <Greeting />
             {lang === "en" ? (
               <h1 style={{ marginTop: "1.1rem" }}>
                 <SplitText text="Discover traditional skills." delay={0.15} style={{ display: "block" }} />
@@ -226,11 +231,15 @@ export default function Home() {
         </Stagger>
       </section>
 
+      <Kolam />
+
       {/* Three doors */}
       <section className="section container" style={{ paddingTop: "1.5rem" }}>
         <SectionHead eyebrow="The three places" title="Mysuru. Salem. Dhanbad." text="Each place has its own theme, its own crafts and its own heritage. Step through a door." link="/places" linkLabel="About the places" />
         {regions.loading ? <SkeletonGrid n={3} h={460} /> : <PlaceDoors places={places} dest={destItems} />}
       </section>
+
+      <Kolam />
 
       {/* Map */}
       <section className="section container" style={{ paddingTop: "1rem" }}>
@@ -243,6 +252,8 @@ export default function Home() {
         <SectionHead eyebrow="Place spotlight" title="One place, centre stage" text="Its voice, its landmarks, its crafts — one place at a time." />
         <PlaceSpotlight places={places} states={states.data?.items || []} dest={destItems} skills={allSkills.data?.items || []} />
       </section>
+
+      <Kolam />
 
       {/* ODOP */}
       <section className="section container" style={{ paddingTop: "1rem" }}>
@@ -258,7 +269,7 @@ export default function Home() {
       </section>
 
       <section className="band section">
-        <Dust n={14} />
+        <Petals n={7} />
         <div className="container" style={{ position: "relative" }}>
           <div className="section-head"><div><Reveal><span className="eyebrow">How it works</span></Reveal>
             <h2 style={{ marginTop: ".7rem" }}><SplitText text="Discover → Learn → Experience → Work" inView /></h2></div></div>

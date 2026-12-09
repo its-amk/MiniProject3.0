@@ -13,7 +13,7 @@ const finePointer = () => typeof window !== "undefined" && window.matchMedia("(h
 export function SmoothScroll() {
   const reduce = useReducedMotion();
   useEffect(() => {
-    if (reduce || !finePointer()) return;
+    if (reduce || !finePointer() || (navigator.hardwareConcurrency || 8) <= 4) return;   // skip on low-power devices
     const lenis = new Lenis({ duration: 1.15, easing: (t) => 1 - Math.pow(1 - t, 4), smoothWheel: true });
     let id;
     const raf = (t) => { lenis.raf(t); id = requestAnimationFrame(raf); };
@@ -50,7 +50,7 @@ export function IntroLoader() {
             ))}
           </div>
           <motion.div className="intro-bar" initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 1.4, ease, delay: 0.3 }} />
-          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 0.7 }} transition={{ delay: 0.8 }} className="intro-sub">28 states · 8 union territories · every district</motion.p>
+          <motion.p initial={{ opacity: 0 }} animate={{ opacity: 0.7 }} transition={{ delay: 0.8 }} className="intro-sub">Mysuru · Salem · Dhanbad</motion.p>
         </motion.div>
       )}
     </AnimatePresence>
@@ -181,9 +181,9 @@ export function DragRail({ children }) {
 }
 
 /* Floating gold dust for hero backgrounds */
-export function Dust({ n = 22 }) {
+export function Dust({ n = 8 }) {
   const reduce = useReducedMotion();
-  if (reduce) return null;
+  if (reduce || !finePointer()) return null;
   return (
     <div className="dust" aria-hidden="true">
       {Array.from({ length: n }).map((_, i) => (
