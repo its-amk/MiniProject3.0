@@ -1,3 +1,4 @@
+import { PHOTOS } from "../photos";
 import { useState } from "react";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -45,6 +46,11 @@ export function About() {
           ["MySQL", "26 relational tables with foreign keys, indexes, soft deletion and timestamps."], ["Optional Gemini RAG", "Assistant grounded in portal records with a deterministic fallback."]].map(([t, d]) => (
           <motion.div key={t} className="panel" variants={item}><h3>{t}</h3><p className="muted small" style={{ marginTop: ".4rem" }}>{d}</p></motion.div>
         ))}</Stagger>
+      </section>
+      <section className="container section" style={{ paddingTop: 0 }}>
+        <Reveal><h2 style={{ fontSize: "1.6rem", marginBottom: ".8rem" }}>Photo credits</h2></Reveal>
+        <p className="muted small" style={{ maxWidth: 760 }}>Photographs of real places are from Wikimedia Commons and are used under their free licences; each link opens the file page with its licence. Dancer, garland and mandala illustrations are original artwork made for this project.</p>
+        <ul className="credits">{Object.entries(PHOTOS).map(([k, p]) => <li key={k}><a className="link" href={p.page} target="_blank" rel="noreferrer">{p.file}</a> — {p.by}</li>)}</ul>
       </section>
     </>
   );

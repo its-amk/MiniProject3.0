@@ -5,6 +5,7 @@ import { api } from "../api";
 import { useAuth } from "../auth";
 import { daysLeft, fmtDate, money, useApi } from "../hooks";
 import Art, { RegionArt } from "../ui/Art";
+import { PHOTOS } from "../photos";
 import { DestCard, OppCard, SaveButton, SkillCard } from "../ui/cards";
 import { DemoNotice, Empty, ErrorBox, Field, Icon, Modal, Reveal, SourceBox, Stagger, Tabs, VBadge, ease, initials, useToast } from "../ui/kit";
 import { Parallax, SplitText } from "../ui/motion";
@@ -14,12 +15,12 @@ function Loading() {
   return <div className="container"><div className="skeleton" style={{ height: 380, marginTop: "1.5rem", borderRadius: 26 }} /><div className="skeleton" style={{ height: 240, marginTop: "2rem" }} /></div>;
 }
 
-function Hero({ motif, accent, image, crumbs, eyebrow, title, sub, badges, colors }) {
+function Hero({ motif, accent, image, photo, crumbs, eyebrow, title, sub, badges, colors }) {
   return (
     <div className="container">
       <nav className="crumbs" aria-label="Breadcrumb">{crumbs.map(([to, l], i) => <span key={i}>{to ? <Link to={to}>{l}</Link> : l}{i < crumbs.length - 1 && " / "}</span>)}</nav>
       <motion.div className="detail-hero" initial={{ opacity: 0, y: 24, scale: 0.98 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: 1, ease }}>
-        {typeof motif === "string" ? <Parallax speed={0.2} style={{ position: "absolute", inset: "-50px 0", zIndex: -2 }}><Art motif={motif} accent={accent} image={image} colors={colors} /></Parallax> : motif}
+        {typeof motif === "string" ? <Parallax speed={0.2} style={{ position: "absolute", inset: "-50px 0", zIndex: -2 }}><Art motif={motif} accent={accent} image={image} photo={photo} credit colors={colors} /></Parallax> : motif}
         <div className="inner">
           <div className="row" style={{ marginBottom: "1rem" }}>{badges}</div>
           {eyebrow && <div className="state" style={{ fontSize: ".75rem", letterSpacing: ".2em", textTransform: "uppercase", fontWeight: 700, opacity: 0.85 }}>{eyebrow}</div>}
@@ -67,7 +68,7 @@ export function SkillDetail() {
   const pending = s.verification.status === "pending";
   return (
     <>
-      <Hero motif={s.motif} accent={s.region?.accent} image={s.image_url} title={s.name} sub={s.summary}
+      <Hero motif={s.motif} accent={s.region?.accent} image={s.image_url} photo={PHOTOS[s.slug]} title={s.name} sub={s.summary}
         eyebrow={`${s.category?.name} · ${s.region?.name}, ${s.region?.state}`}
         crumbs={[["/", "Home"], ["/skills", "Skills"], [null, s.name]]}
         badges={<><VBadge status={s.verification.status} />{s.gi_status && <span className="badge plain">{s.gi_status}</span>}</>} />
@@ -215,7 +216,7 @@ export function DestinationDetail() {
   const { destination: d, jobs } = r.data;
   return (
     <>
-      <Hero motif={d.motif} image={d.image_url} colors={d.region?.state_slug ? sceneColors(stateTheme(d.region.state_slug)) : undefined} title={d.name} sub={d.summary} eyebrow={`${d.kind} · ${d.region?.name}, ${d.region?.state}`}
+      <Hero motif={d.motif} image={d.image_url} photo={PHOTOS[d.slug]} colors={d.region?.state_slug ? sceneColors(stateTheme(d.region.state_slug)) : undefined} title={d.name} sub={d.summary} eyebrow={`${d.kind} · ${d.region?.name}, ${d.region?.state}`}
         crumbs={[["/", "Home"], ["/tourism", "Tourism"], [null, d.name]]} badges={<VBadge status={d.verification.status} />} />
       <div className="container detail-grid">
         <article className="prose">

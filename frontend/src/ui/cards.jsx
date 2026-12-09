@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 import Art from "./Art";
+import { PHOTOS } from "../photos";
 import { Icon, TiltCard, VBadge, initials, useToast } from "./kit";
 import { useAuth } from "../auth";
 import { daysLeft, money } from "../hooks";
@@ -31,7 +32,7 @@ export function SkillCard({ s }) {
   return (
     <TiltCard to={`/skills/${s.slug}`}>
       <div className="card-media">
-        <Art motif={s.motif} accent={s.region?.accent} title={s.name} image={s.image_url} />
+        <Art motif={s.motif} accent={s.region?.accent} title={s.name} image={s.image_url} photo={PHOTOS[s.slug]} />
         <div className="badge-wrap"><VBadge status={s.verification.status} /></div>
       </div>
       <div className="card-body">
@@ -85,7 +86,7 @@ export function DestCard({ d, tall }) {
   return (
     <TiltCard to={`/tourism/${d.slug}`}>
       <div className="card-media" style={tall ? { aspectRatio: "4 / 5" } : null}>
-        <Art motif={d.motif} title={d.name} image={d.image_url} colors={d.region?.state_slug ? sceneColors(stateTheme(d.region.state_slug)) : undefined} />
+        <Art motif={d.motif} title={d.name} image={d.image_url} photo={PHOTOS[d.slug]} colors={d.region?.state_slug ? sceneColors(stateTheme(d.region.state_slug)) : undefined} />
         <div className="badge-wrap"><VBadge status={d.verification.status} /></div>
       </div>
       <div className="card-body">

@@ -899,25 +899,62 @@ section.section, .band, .chapter-block { content-visibility: auto; contain-intri
 @media (max-width: 900px) { .hd-2 { display: none; } .hero-dancers .dancer { opacity: .16; height: 46vh; } }
 
 .dancer * { transform-box: view-box; }
-.hero-dancers .dancer { will-change: transform; contain: layout paint; }
-.hero-dancers .dancer { animation: d-bob 1.2s var(--dly, 0s) ease-in-out infinite; }
-.d-head { transform-origin: 110px 60px; animation: d-attami 2.4s var(--dly, 0s) ease-in-out infinite; }
-.d-fan { transform-origin: 110px 130px; animation: d-fan 2.4s var(--dly, 0s) ease-in-out infinite; }
-.d-arm-l { transform-origin: 84px 74px; }
-.d-arm-r { transform-origin: 136px 74px; }
-.pose-0 .d-arm-l { animation: d-arm-l 4.8s var(--dly, 0s) ease-in-out infinite; }
-.pose-0 .d-arm-r { animation: d-arm-r 4.8s var(--dly, 0s) ease-in-out infinite; }
-.pose-1 .d-arm-l { animation: d-arm-r2 4.8s var(--dly, 0s) ease-in-out infinite; }
-.pose-1 .d-arm-r { animation: d-arm-l2 4.8s var(--dly, 0s) ease-in-out infinite; }
-.pose-2 .d-arm-l { animation: d-arm-l 3.6s var(--dly, 0s) ease-in-out infinite reverse; }
-.pose-2 .d-arm-r { animation: d-arm-r 3.6s var(--dly, 0s) ease-in-out infinite reverse; }
-@keyframes d-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
-@keyframes d-attami { 0%, 40%, 100% { transform: translateX(0); } 50% { transform: translateX(-4px); } 60% { transform: translateX(4px); } 70% { transform: translateX(0); } }
-@keyframes d-fan { 0%, 100% { transform: rotate(-2deg) scaleX(1); } 50% { transform: rotate(2deg) scaleX(1.05); } }
-@keyframes d-arm-l { 0%, 20%, 100% { transform: rotate(0); } 35%, 55% { transform: rotate(52deg); } 70% { transform: rotate(-14deg); } }
-@keyframes d-arm-r { 0%, 45%, 100% { transform: rotate(0); } 60%, 80% { transform: rotate(-52deg); } 90% { transform: rotate(12deg); } }
-@keyframes d-arm-l2 { 0%, 100% { transform: rotate(-30deg); } 50% { transform: rotate(20deg); } }
-@keyframes d-arm-r2 { 0%, 100% { transform: rotate(30deg); } 50% { transform: rotate(-20deg); } }
+.hero-dancers .dancer { contain: layout paint; }
+/* One 8 s loop of real adavus:
+   0–28%  tatta adavu — foot stamps in araimandi (R, L, R)
+   30–48% natta adavu to the right — leg stretched sideways on the heel, arms follow, gaze to the foot
+   54–72% natta adavu to the left
+   78–96% alapadma flourish — forearms rise, wrists turn, neck glides (attami) */
+.dancer { --T: 8s; --E: cubic-bezier(.45, 0, .35, 1); }
+.d-root  { transform-origin: 110px 158px; animation: dz-root  var(--T) var(--dly, 0s) var(--E) infinite; }
+.d-torso { transform-origin: 110px 158px; animation: dz-torso var(--T) var(--dly, 0s) var(--E) infinite; }
+.d-fan   { transform-origin: 110px 150px; animation: dz-fan   var(--T) var(--dly, 0s) var(--E) infinite; }
+.d-head  { transform-origin: 110px 84px;  animation: dz-head  var(--T) var(--dly, 0s) var(--E) infinite; }
+.d-iris  { animation: dz-eyes var(--T) var(--dly, 0s) var(--E) infinite; }
+.leg-L  { transform-origin: 97px 158px;  animation: dz-legL  var(--T) var(--dly, 0s) var(--E) infinite; }
+.shin-L { transform-origin: 64px 196px;  animation: dz-shinL var(--T) var(--dly, 0s) var(--E) infinite; }
+.foot-L { transform-origin: 66px 250px;  animation: dz-footL var(--T) var(--dly, 0s) var(--E) infinite; }
+.leg-R  { transform-origin: 123px 158px; animation: dz-legR  var(--T) var(--dly, 0s) var(--E) infinite; }
+.shin-R { transform-origin: 156px 196px; animation: dz-shinR var(--T) var(--dly, 0s) var(--E) infinite; }
+.foot-R { transform-origin: 154px 250px; animation: dz-footR var(--T) var(--dly, 0s) var(--E) infinite; }
+.arm-L  { transform-origin: 93px 92px;   animation: dz-armL  var(--T) var(--dly, 0s) var(--E) infinite; }
+.fore-L { transform-origin: 62px 95px;   animation: dz-foreL var(--T) var(--dly, 0s) var(--E) infinite; }
+.hand-L { transform-origin: 33px 90px;   animation: dz-handL var(--T) var(--dly, 0s) var(--E) infinite; }
+.arm-R  { transform-origin: 127px 92px;  animation: dz-armR  var(--T) var(--dly, 0s) var(--E) infinite; }
+.fore-R { transform-origin: 158px 95px;  animation: dz-foreR var(--T) var(--dly, 0s) var(--E) infinite; }
+.hand-R { transform-origin: 187px 90px;  animation: dz-handR var(--T) var(--dly, 0s) var(--E) infinite; }
+.d-shadow { transform-origin: 110px 262px; animation: dz-shadow var(--T) var(--dly, 0s) var(--E) infinite; }
+
+@keyframes dz-root {
+  0%, 9%, 13%, 15%, 19%, 21%, 25%, 28%, 100% { transform: translate(0, 0); }
+  11%, 17%, 23% { transform: translate(0, 3px); }
+  36%, 44% { transform: translate(-7px, 9px); }  50% { transform: translate(0, 0); }
+  60%, 68% { transform: translate(7px, 9px); }   74% { transform: translate(0, 0); }
+  84%, 92% { transform: translate(0, -2px); }
+}
+@keyframes dz-shadow { 0%, 28%, 50%, 74%, 100% { transform: scaleX(1); } 36%, 44%, 60%, 68% { transform: scaleX(1.18); } }
+@keyframes dz-torso { 0%, 30%, 50%, 54%, 74%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(-5deg); } 60%, 68% { transform: rotate(5deg); } 86% { transform: rotate(-1.5deg); } 90% { transform: rotate(1.5deg); } }
+@keyframes dz-fan { 0%, 30%, 50%, 54%, 74%, 100% { transform: rotate(0) scaleX(1); } 36%, 44% { transform: rotate(6deg) scaleX(1.06); } 60%, 68% { transform: rotate(-6deg) scaleX(1.06); } 11%, 17%, 23% { transform: scaleY(.97); } }
+@keyframes dz-head {
+  0%, 30%, 50%, 54%, 74%, 78%, 100% { transform: translate(0, 0) rotate(0); }
+  36%, 44% { transform: translate(3px, 1px) rotate(9deg); } 60%, 68% { transform: translate(-3px, 1px) rotate(-9deg); }
+  82% { transform: translateX(-4px); } 85% { transform: translateX(4px); } 88% { transform: translateX(-4px); } 91% { transform: translateX(4px); } 94% { transform: translateX(0); }
+}
+@keyframes dz-eyes { 0%, 30%, 50%, 54%, 74%, 100% { transform: translateX(0); } 36%, 44% { transform: translate(1.6px, 1px); } 60%, 68% { transform: translate(-1.6px, 1px); } }
+/* stamps: the leg lifts a little and strikes the floor */
+@keyframes dz-legR { 0%, 9%, 13%, 21%, 25%, 30%, 100% { transform: translateY(0) rotate(0); } 11%, 23% { transform: translateY(-11px) rotate(-3deg); } 36%, 44% { transform: rotate(-6deg); } 50% { transform: rotate(0); } }
+@keyframes dz-legL { 0%, 15%, 19%, 54%, 100% { transform: translateY(0) rotate(0); } 17% { transform: translateY(-11px) rotate(3deg); } 60%, 68% { transform: rotate(6deg); } 74% { transform: rotate(0); } }
+@keyframes dz-shinR { 0%, 30%, 50%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(-40deg); } }
+@keyframes dz-shinL { 0%, 54%, 74%, 100% { transform: rotate(0); } 60%, 68% { transform: rotate(40deg); } }
+@keyframes dz-footR { 0%, 30%, 50%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(-22deg); } 11%, 23% { transform: rotate(4deg); } }
+@keyframes dz-footL { 0%, 54%, 74%, 100% { transform: rotate(0); } 60%, 68% { transform: rotate(22deg); } 17% { transform: rotate(-4deg); } }
+/* arms: natyarambhe (stretched out) → follow the leg in natta → alapadma flourish */
+@keyframes dz-armR { 0%, 30%, 50%, 54%, 74%, 78%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(30deg); } 60%, 68% { transform: rotate(-26deg); } 84%, 92% { transform: rotate(-12deg); } }
+@keyframes dz-armL { 0%, 30%, 50%, 54%, 74%, 78%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(26deg); } 60%, 68% { transform: rotate(-30deg); } 84%, 92% { transform: rotate(12deg); } }
+@keyframes dz-foreR { 0%, 78%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(6deg); } 60%, 68% { transform: rotate(-10deg); } 84%, 92% { transform: rotate(-72deg); } }
+@keyframes dz-foreL { 0%, 78%, 100% { transform: rotate(0); } 36%, 44% { transform: rotate(10deg); } 60%, 68% { transform: rotate(-6deg); } 84%, 92% { transform: rotate(72deg); } }
+@keyframes dz-handR { 0%, 78%, 100% { transform: rotate(0); } 11%, 17%, 23% { transform: rotate(-8deg); } 84% { transform: rotate(-35deg); } 88% { transform: rotate(25deg); } 92% { transform: rotate(-35deg); } }
+@keyframes dz-handL { 0%, 78%, 100% { transform: rotate(0); } 11%, 17%, 23% { transform: rotate(8deg); } 84% { transform: rotate(35deg); } 88% { transform: rotate(-25deg); } 92% { transform: rotate(35deg); } }
 .paused *, .paused { animation-play-state: paused !important; }
 
 /* Marigold toran across the top of the hero */
@@ -961,3 +998,15 @@ section.section, .band, .chapter-block { content-visibility: auto; contain-intri
 /* Paint each hero scene once and let the GPU scale/fade it. */
 .hs-layer { will-change: transform, opacity; contain: strict; }
 .petals i { contain: strict; }
+
+/* ============================================================ v10 — real photos */
+.art-wrap { position: relative; display: block; width: 100%; height: 100%; overflow: hidden; }
+.art-wrap > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.art-wrap > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: photo-in .9s ease both; }
+@keyframes photo-in { from { opacity: 0; } to { opacity: 1; } }
+.hs-layer .art-wrap > img, .cinema-art .art-wrap > img { animation: photo-in .9s ease both, kenburns 14s ease-in-out infinite alternate; transform-origin: 60% 40%; }
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.12); } }
+.place-door .art-wrap > img, .sspot-art .art-wrap > img { filter: saturate(1.08); }
+.photo-credit { position: absolute; right: .6rem; bottom: .5rem; z-index: 2; font-size: .62rem; font-weight: 600; color: #fff; background: rgba(0,0,0,.45); padding: .15rem .45rem; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { .art-wrap > img { animation: none !important; } }
+.credits { columns: 2; font-size: .88rem; line-height: 1.9; padding-left: 1.1rem; } @media (max-width: 700px) { .credits { columns: 1; } }

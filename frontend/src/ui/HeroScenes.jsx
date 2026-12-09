@@ -1,6 +1,7 @@
 /* Rotating hero: landmarks of Mysuru, Salem and Dhanbad cross-fade every few seconds, each in its
    state's theme, and the whole scene tilts with the pointer. */
 import { useEffect, useState } from "react";
+import { PHOTOS } from "../photos";
 import { Link } from "react-router-dom";
 import { AnimatePresence, motion, useReducedMotion, useTransform } from "framer-motion";
 import Art from "./Art";
@@ -34,7 +35,7 @@ export default function HeroScenes({ mx, my }) {
       <AnimatePresence initial={false}>
         <motion.div key={i} className="hs-layer" initial={{ opacity: 0, scale: 1.15 }} animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.98 }} transition={{ duration: 1.4, ease }}>
-          <Art motif={motif} colors={sceneColors(stateTheme(st))} title={name} />
+          <Art motif={motif} colors={sceneColors(stateTheme(st))} title={name} photo={PHOTOS[to.split("/").pop()]} />
         </motion.div>
       </AnimatePresence>
       <div className="hs-band" style={{ background: `${patternUrl(stateTheme(st).pattern, "rgba(255,255,255,.22)", "rgba(255,255,255,.12)")}, ${stateTheme(st).primary}` }} />
@@ -42,7 +43,7 @@ export default function HeroScenes({ mx, my }) {
         <motion.div key={name} className="hs-caption" initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.6, ease }}>
           <span>Now showing</span>
           <Link to={to}><b>{name}</b></Link>
-          <small>{place}</small>
+          <small>{place}{PHOTOS[to.split("/").pop()] ? ` · Photo: ${PHOTOS[to.split("/").pop()].by}` : ""}</small>
         </motion.div>
       </AnimatePresence>
       <div className="hs-dots">{SCENES.map((s, k) => <button key={k} className={k === i ? "on" : ""} onClick={() => setI(k)} aria-label={`Show ${s[1]}`} />)}</div>

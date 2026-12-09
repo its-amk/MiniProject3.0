@@ -1,7 +1,8 @@
+import { photoFor } from "../photos";
 /* Resolution-independent illustrations for crafts, destinations and regions.
    Pure SVG → razor-sharp at any size (4K / retina) and zero image weight.
    If a record has a real image_url (added by an admin), that photo is used instead. */
-import { useId } from "react";
+import { useId, useState } from "react";
 import { motion, useTransform } from "framer-motion";
 
 const useTransformSafe = (v, k) => useTransform(v, (n) => n * k); // eslint-disable-line react-hooks/rules-of-hooks
@@ -438,9 +439,22 @@ function Motif({ m, id, a }) {
   }
 }
 
-export default function Art({ motif = "generic", accent, title, className, image, colors, archival }) {
+/* A real photo layered over the drawn art; if the photo fails to load the art stays visible. */
+function PhotoOver({ photo, title, className, children, credit }) {
+  const [ok, setOk] = useState(true);
+  const src = typeof photo === "string" ? photo : photo.src;
+  return (
+    <span className={`art-wrap ${className || ""}`}>
+      {children}
+      {ok && <img src={src} alt={title || ""} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setOk(false)} />}
+      {ok && credit && photo.by && <span className="photo-credit">Photo: {photo.by} · Wikimedia Commons</span>}
+    </span>
+  );
+}
+
+export default function Art({ motif = "generic", accent, title, className, image, colors, archival, photo, credit }) {
   const raw = useId().replace(/:/g, "");
-  if (image) return <img src={image} alt={title || ""} loading="lazy" className={className} />;
+  if (photo || image) return <PhotoOver photo={photo || image} title={title} className={className} credit={credit}><Art motif={motif} accent={accent} title={title} colors={colors} archival={archival} /></PhotoOver>;
   const [a0, b0] = PALETTE[motif] || PALETTE.generic;
   const a = accent && !LIGHT.includes(motif)
     ? shade(accent, 0.04) : a0;
@@ -460,10 +474,10 @@ export default function Art({ motif = "generic", accent, title, className, image
 
 /* Region cover art */
 const LANDSCAPES = ["hill", "lake", "temple", "fort", "garden", "falls", "beach", "dome"];
-export function RegionArt({ slug = "", motif, colors, archival }) {
+export function RegionArt({ slug = "", motif, colors, archival, photo = true, credit }) {
   const map = { mysuru: "palace", salem: "hill", dhanbad: "dam" };
   const h = [...slug].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) >>> 0, 7);
-  return <Art motif={motif || map[slug] || LANDSCAPES[h % LANDSCAPES.length]} title={slug} colors={colors} archival={archival} />;
+  return <Art motif={motif || map[slug] || LANDSCAPES[h % LANDSCAPES.length]} title={slug} colors={colors} archival={archival} photo={photo && !archival ? photoFor(slug) : null} credit={credit} />;
 }
 
 /* Big homepage composite — layered so it can move with the pointer (mx/my motion values). */
